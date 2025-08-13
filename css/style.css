@@ -1,0 +1,2899 @@
+/* reset */
+html, body, div, span,
+*, *::before, *::after,
+object, iframe,
+h1, h2, h3, h4, p, a, img,
+strong, cite, ul, li, form, embed,
+header, section, footer,
+audio, video	{ font-size: 100%; font: inherit; margin: 0; padding: 0; box-sizing: border-box; outline: none; }
+ul				{ list-style: none; }
+
+body {
+	font: normal 18px/30px "Maison Neue";
+	color: #0f1319;
+	overflow-x: hidden;
+}
+
+b {
+	font-weight: bold;
+}
+
+/* title */
+h1 { font: bold 70px/70px "Forza"; text-shadow: 0px 0px 2px rgba(0,0,0,0.6); }
+h2 { font: normal 30px/30px "Forza Book"; text-shadow: 0px 0px 2px rgba(0,0,0,0.6); }
+h3 { font: bold 25px/17px "Forza Book"; text-shadow: 0px 0px 2px rgba(0,0,0,0.6); }
+h4 { font: normal 26px/30px "Forza Book"; text-shadow: 0px 0px 2px rgba(0,0,0,0.6); }
+
+/* transition */
+a {
+	text-decoration: none;
+	-webkit-tap-highlight-color: transparent;
+	-webkit-transition: all .3s ease;
+}
+
+/* header */
+header {
+	width: 100%;
+	height: 85px;
+	padding: 25px 0;
+	position: absolute;
+	top: 0;
+	z-index: 800;
+}
+
+header .container {
+	width: 1600px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin: 0 auto;
+}
+
+header .logo {
+	width: 360px;
+	margin: 0 auto;
+	position: absolute;
+	left: 0;
+	right: 0;
+}
+header .logo img {
+    width: 85%;
+    height: auto;
+    display: block;
+}
+
+header ul {
+	display: inline-block;
+}
+header ul:first-child li {
+	float: left;
+	margin: 0 50px 0 0;
+}
+header ul:last-child li {
+	float: left;
+	margin: 0 0 0 50px;
+}
+header ul:first-child li:last-child,
+header ul:last-child li:first-child {
+	margin: 0;
+}
+header ul li a {
+	color: #2964cc;
+    font: bold 16px / 60px "Forza";
+    text-transform: uppercase;
+    display: block;
+}
+header ul li a:hover {
+	-webkit-transform: scale(1.1);
+}
+
+
+
+/* featured 3 pdf*/
+a.wpp_button {
+	width: 60px;
+	height: 60px;
+	background: url(../img/icons/wpp.png) no-repeat center center;
+	background-size: cover;
+	text-indent: 200%;
+	white-space: nowrap;
+	overflow: hidden;
+	position: fixed;
+	bottom: 30px;
+	right: 30px;
+	z-index: 100;
+}
+section#featured3 {
+	width: 100%;
+	height: 100vh;
+	background: url(../img/featured/home.jpg) no-repeat center center;
+	background-size: cover;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	overflow: hidden;
+}
+
+section#featured3.small {
+	height: 80vh;
+	background: #0f131900;
+	overflow: initial;
+}
+section#featured3.boats,
+section#featured3.faq,
+section#featured3.contact,
+section#featured3.resellers {
+	height: 80vh;
+	background-image: url(../img/featured/home_slide_2.jpg);
+	position: relative;
+}
+section#featured3.faq {
+	background-image: url(../img/featured/faq.jpg);
+}
+section#featured3.contact {
+	background-image: url(../img/featured/contato.jpg);
+}
+section#featured3.resellers {
+	background-image: url(../img/featured/revendedores.jpg);
+}
+section#featured3.boats::before,
+section#featured3.faq::before,
+section#featured3.contact::before,
+section#featured3.resellers::before {
+	content: "";
+	width: 100%;
+	height: 120px;
+	background: #ffffff;
+	-webkit-clip-path: polygon(50% 99.75%, 100% 0, 100% 100%, 50% 100%, 50% 100%, 0 100%, 0 0);
+	position: absolute;
+	left: 0;
+	bottom: 0;
+}
+section#featured3.boats::after,
+section#featured3.faq::after,
+section#featured3.contact::after,
+section#featured3.resellers::after {
+	content: "";
+	width: 100%;
+	height: 180px;
+	background: #2964cc;
+	-webkit-clip-path: polygon(50% 99.75%, 100% 0, 100% 60%, 50% 100%, 50% 100%, 0 60%, 0 0);
+	position: absolute;
+	top: auto;
+	left: 0;
+	bottom: 0;
+	-webkit-transform: none;
+	-webkit-animation: none;
+}
+section#featured3.sobre {
+	background-image: url(../img/featured/sobre.jpg);
+}
+
+section#featured3 .container {
+	width: 1080px;
+	color: #ffffff;
+	text-align: center;
+	margin: 0 auto;
+	position: relative;
+	z-index: 1;
+}
+
+section#featured3 .tag {
+	color: #2964cc;
+	font: bold 20px/24px "Forza";
+	text-transform: uppercase;
+}
+
+section#featured3 .title {
+	text-transform: uppercase;
+	margin: 15px 0 0 0;
+}
+section#featured3.boats .title h1,
+section#featured3.faq .title h1,
+section#featured3.contact .title h1,
+section#featured3.resellers .title h1 {
+	font: bold 60px/60px "Forza";
+}
+section#featured3 .title::after {
+	content: "";
+	width: 75px;
+	height: 5px;
+	background: #2964cc;
+	display: block;
+	margin: 15px auto 0;
+}
+section#featured3.boats .title::after,
+section#featured3.faq .title::after,
+section#featured3.contact .title::after,
+section#featured3.resellers .title::after {
+	display: none;
+}
+
+section#featured3 .button {
+	width: 204px;
+	text-align: center;
+	margin: 0 auto;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 180px;
+	z-index: 2;
+	-webkit-transition: all .3s ease;
+}
+section#featured3 .button:hover {
+	bottom: 160px;
+}
+section#featured3 .button::before {
+	content: "";
+	width: 2px;
+	height: 180px;
+	background: url(../img/icons/border_v_dotted_bar_blue.svg) no-repeat center center;
+	background-size: cover;
+	margin: 0 auto;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: -180px;
+	-webkit-transition: all .3s ease;
+}
+section#featured3 .button:hover::before {
+	height: 160px;
+	bottom: -160px;
+}
+section#featured3 .button a {
+	color: #ffffff;
+	font: bold 16px/64px "Forza";
+	text-transform: uppercase;
+	border: 2px solid #2964cc;
+	border-radius: 6px;
+	display: inline-block;
+	padding: 0 60px;
+}
+section#featured3 .button:hover a {
+	background: #2964cc;
+}
+
+section#featured3 img {
+	width: 800px;
+	height: auto;
+	display: block;
+	margin: 0 auto;
+}
+section#featured3.small .title {
+	margin: 300px 0 60px 0;
+}
+
+
+/* featured 22 boat show*/
+section#featured22 {
+	width: 100%;
+	height: 100vh;
+	background: url(../img/featured/home.jpg) no-repeat center center;
+	background-size: cover;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	overflow: hidden;
+}
+
+section#featured22.small {
+	height: 55vh;
+	background: #0F1319;
+	overflow: initial;
+}
+section#featured22.boats,
+section#featured22.faq,
+section#featured22.contact,
+section#featured22.resellers {
+	height: 80vh;
+	background-image: url(../img/featured/boat_show.jpg);
+	position: relative;
+}
+section#featured22.faq {
+	background-image: url(../img/featured/faq.jpg);
+}
+section#featured22.contact {
+	background-image: url(../img/featured/contato.jpg);
+}
+section#featured22.resellers {
+	background-image: url(../img/featured/revendedores.jpg);
+}
+section#featured22.boats::before,
+section#featured22.faq::before,
+section#featured22.contact::before,
+section#featured22.resellers::before {
+	content: "";
+	width: 100%;
+	height: 120px;
+	background: #ffffff;
+	-webkit-clip-path: polygon(50% 99.75%, 100% 0, 100% 100%, 50% 100%, 50% 100%, 0 100%, 0 0);
+	position: absolute;
+	left: 0;
+	bottom: 0;
+}
+section#featured22.boats::after,
+section#featured22.faq::after,
+section#featured22.contact::after,
+section#featured22.resellers::after {
+	content: "";
+	width: 100%;
+	height: 180px;
+	background: #2964cc;
+	-webkit-clip-path: polygon(50% 99.75%, 100% 0, 100% 60%, 50% 100%, 50% 100%, 0 60%, 0 0);
+	position: absolute;
+	top: auto;
+	left: 0;
+	bottom: 0;
+	-webkit-transform: none;
+	-webkit-animation: none;
+}
+section#featured22.sobre {
+	background-image: url(../img/featured/sobre.jpg);
+}
+
+section#featured22 .container {
+	width: 1080px;
+	color: #ffffff;
+	text-align: center;
+	margin: 0 auto;
+	position: relative;
+	z-index: 1;
+}
+
+section#featured22 .tag {
+	color: #2964cc;
+	font: bold 20px/24px "Forza";
+	text-transform: uppercase;
+}
+
+section#featured22 .title {
+	text-transform: uppercase;
+	margin: 15px 0 0 100;
+}
+section#featured22.boats .title h1,
+section#featured22.faq .title h1,
+section#featured22.contact .title h1,
+section#featured22.resellers .title h1 {
+	font: bold 60px/60px "Forza";
+}
+section#featured22 .title::after {
+	content: "";
+	width: 75px;
+	height: 5px;
+	background: #2964cc;
+	display: block;
+	margin: 15px auto 0;
+}
+section#featured22.boats .title::after,
+section#featured22.faq .title::after,
+section#featured22.contact .title::after,
+section#featured22.resellers .title::after {
+	display: none;
+}
+
+section#featured22 .button {
+	width: 204px;
+	text-align: center;
+	margin: 0 auto;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 180px;
+	z-index: 2;
+	-webkit-transition: all .3s ease;
+}
+section#featured22 .button:hover {
+	bottom: 160px;
+}
+section#featured22 .button::before {
+	content: "";
+	width: 2px;
+	height: 180px;
+	background: url(../img/icons/border_v_dotted_bar_blue.svg) no-repeat center center;
+	background-size: cover;
+	margin: 0 auto;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: -180px;
+	-webkit-transition: all .3s ease;
+}
+section#featured22 .button:hover::before {
+	height: 160px;
+	bottom: -160px;
+}
+section#featured22 .button a {
+	color: #ffffff;
+	font: bold 16px/64px "Forza";
+	text-transform: uppercase;
+	border: 2px solid #2964cc;
+	border-radius: 6px;
+	display: inline-block;
+	padding: 0 60px;
+}
+section#featured22 .button:hover a {
+	background: #2964cc;
+}
+
+section#featured22 img {
+	width: 920px;
+	height: auto;
+	display: block;
+	margin: 0 auto;
+}
+section#featured22.small .title {
+	margin: 300px 0 60px 0;
+}
+
+/* featured 2 lanchas*/
+section#featured2 {
+	width: 100%;
+	height: 100vh;
+	background: url(../img/featured/home.jpg) no-repeat center center;
+	background-size: cover;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	overflow: hidden;
+}
+
+section#featured2.small {
+	height: 55vh;
+	background: #0F1319;
+	overflow: initial;
+}
+section#featured2.boats,
+section#featured2.faq,
+section#featured2.contact,
+section#featured2.resellers {
+	height: 80vh;
+	background-image: url(../img/featured/boats.jpg);
+	position: relative;
+}
+section#featured2.faq {
+	background-image: url(../img/featured/faq.jpg);
+}
+section#featured2.contact {
+	background-image: url(../img/featured/contato.jpg);
+}
+section#featured2.resellers {
+	background-image: url(../img/featured/revendedores.jpg);
+}
+section#featured2.boats::before,
+section#featured2.faq::before,
+section#featured2.contact::before,
+section#featured2.resellers::before {
+	content: "";
+	width: 100%;
+	height: 120px;
+	background: #ffffff;
+	-webkit-clip-path: polygon(50% 99.75%, 100% 0, 100% 100%, 50% 100%, 50% 100%, 0 100%, 0 0);
+	position: absolute;
+	left: 0;
+	bottom: 0;
+}
+section#featured2.boats::after,
+section#featured2.faq::after,
+section#featured2.contact::after,
+section#featured2.resellers::after {
+	content: "";
+	width: 100%;
+	height: 180px;
+	background: #2964cc;
+	-webkit-clip-path: polygon(50% 99.75%, 100% 0, 100% 60%, 50% 100%, 50% 100%, 0 60%, 0 0);
+	position: absolute;
+	top: auto;
+	left: 0;
+	bottom: 0;
+	-webkit-transform: none;
+	-webkit-animation: none;
+}
+section#featured2.sobre {
+	background-image: url(../img/featured/sobre.jpg);
+}
+
+section#featured2 .container {
+	width: 1080px;
+	color: #ffffff;
+	text-align: center;
+	margin: 0 auto;
+	position: relative;
+	z-index: 1;
+}
+
+section#featured2 .tag {
+	color: #2964cc;
+	font: bold 20px/24px "Forza";
+	text-transform: uppercase;
+}
+
+section#featured2 .title {
+	text-transform: uppercase;
+	margin: 15px 0 0 100;
+}
+section#featured2.boats .title h1,
+section#featured2.faq .title h1,
+section#featured2.contact .title h1,
+section#featured2.resellers .title h1 {
+	font: bold 60px/60px "Forza";
+}
+section#featured2 .title::after {
+	content: "";
+	width: 75px;
+	height: 5px;
+	background: #2964cc;
+	display: block;
+	margin: 15px auto 0;
+}
+section#featured2.boats .title::after,
+section#featured2.faq .title::after,
+section#featured2.contact .title::after,
+section#featured2.resellers .title::after {
+	display: none;
+}
+
+section#featured2 .button {
+	width: 204px;
+	text-align: center;
+	margin: 0 auto;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 180px;
+	z-index: 2;
+	-webkit-transition: all .3s ease;
+}
+section#featured2 .button:hover {
+	bottom: 160px;
+}
+section#featured2 .button::before {
+	content: "";
+	width: 2px;
+	height: 180px;
+	background: url(../img/icons/border_v_dotted_bar_blue.svg) no-repeat center center;
+	background-size: cover;
+	margin: 0 auto;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: -180px;
+	-webkit-transition: all .3s ease;
+}
+section#featured2 .button:hover::before {
+	height: 160px;
+	bottom: -160px;
+}
+section#featured2 .button a {
+	color: #ffffff;
+	font: bold 16px/64px "Forza";
+	text-transform: uppercase;
+	border: 2px solid #2964cc;
+	border-radius: 6px;
+	display: inline-block;
+	padding: 0 60px;
+}
+section#featured2 .button:hover a {
+	background: #2964cc;
+}
+
+section#featured2 img {
+	width: 920px;
+	height: auto;
+	display: block;
+	margin: 0 auto;
+}
+section#featured2.small .title {
+	margin: 300px 0 60px 0;
+}
+
+/* featured pootons*/
+section#featured {
+	width: 100%;
+	height: 100vh;
+	background: url(../img/featured/home.jpg) no-repeat center center;
+	background-size: cover;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	overflow: hidden;
+}
+
+section#featured.small {
+	height: 55vh;
+	background: #0F1319;
+	overflow: initial;
+}
+section#featured.boats,
+section#featured.faq,
+section#featured.contact,
+section#featured.resellers {
+	height: 80vh;
+	background-image: url(../img/featured/boats22.jpg);
+	position: relative;
+}
+section#featured.faq {
+	background-image: url(../img/featured/faq.jpg);
+}
+section#featured.contact {
+	background-image: url(../img/featured/contato.jpg);
+}
+section#featured.resellers {
+	background-image: url(../img/featured/revendedores.jpg);
+}
+section#featured.boats::before,
+section#featured.faq::before,
+section#featured.contact::before,
+section#featured.resellers::before {
+	content: "";
+	width: 100%;
+	height: 120px;
+	background: #ffffff;
+	-webkit-clip-path: polygon(50% 99.75%, 100% 0, 100% 100%, 50% 100%, 50% 100%, 0 100%, 0 0);
+	position: absolute;
+	left: 0;
+	bottom: 0;
+}
+section#featured.boats::after,
+section#featured.faq::after,
+section#featured.contact::after,
+section#featured.resellers::after {
+	content: "";
+	width: 100%;
+	height: 180px;
+	background: #2964cc;
+	-webkit-clip-path: polygon(50% 99.75%, 100% 0, 100% 60%, 50% 100%, 50% 100%, 0 60%, 0 0);
+	position: absolute;
+	top: auto;
+	left: 0;
+	bottom: 0;
+	-webkit-transform: none;
+	-webkit-animation: none;
+}
+section#featured.sobre {
+	background-image: url(../img/featured/sobre.jpg);
+}
+
+section#featured .container {
+	width: 1080px;
+	color: #ffffff;
+	text-align: center;
+	margin: 0 auto;
+	position: relative;
+	z-index: 1;
+}
+
+section#featured .tag {
+	color: #2964cc;
+	font: bold 20px/24px "Forza";
+	text-transform: uppercase;
+}
+
+section#featured .title {
+	text-transform: uppercase;
+	margin: 15px 0 0 0;
+}
+section#featured.boats .title h1,
+section#featured.faq .title h1,
+section#featured.contact .title h1,
+section#featured.resellers .title h1 {
+	font: bold 60px/60px "Forza";
+}
+section#featured .title::after {
+	content: "";
+	width: 75px;
+	height: 5px;
+	background: #2964cc;
+	display: block;
+	margin: 15px auto 0;
+}
+section#featured.boats .title::after,
+section#featured.faq .title::after,
+section#featured.contact .title::after,
+section#featured.resellers .title::after {
+	display: none;
+}
+
+section#featured .button {
+	width: 204px;
+	text-align: center;
+	margin: 0 auto;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 180px;
+	z-index: 2;
+	-webkit-transition: all .3s ease;
+}
+section#featured .button:hover {
+	bottom: 160px;
+}
+section#featured .button::before {
+	content: "";
+	width: 2px;
+	height: 180px;
+	background: url(../img/icons/border_v_dotted_bar_blue.svg) no-repeat center center;
+	background-size: cover;
+	margin: 0 auto;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: -180px;
+	-webkit-transition: all .3s ease;
+}
+section#featured .button:hover::before {
+	height: 160px;
+	bottom: -160px;
+}
+section#featured .button a {
+	color: #ffffff;
+	font: bold 16px/64px "Forza";
+	text-transform: uppercase;
+	border: 2px solid #2964cc;
+	border-radius: 6px;
+	display: inline-block;
+	padding: 0 60px;
+}
+section#featured .button:hover a {
+	background: #2964cc;
+}
+
+section#featured img {
+	width: 920px;
+	height: auto;
+	display: block;
+	margin: 0 auto;
+}
+section#featured.small .title {
+	margin: 300px 0 60px 0;
+}
+
+/* featured barcos*/
+
+section#featured4 {
+	width: 100%;
+	height: 100vh;
+	background: url(../img/featured/home.jpg) no-repeat center center;
+	background-size: cover;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	overflow: hidden;
+}
+
+section#featured4.small {
+	height: 55vh;
+	background: #0F1319;
+	overflow: initial;
+}
+section#featured4.boats,
+section#featured4.faq,
+section#featured4.contact,
+section#featured4.resellers {
+	height: 80vh;
+	background-image: url(../img/featured/boats4.jpg);
+	position: relative;
+}
+section#featured4.faq {
+	background-image: url(../img/featured/faq.jpg);
+}
+section#featured4.contact {
+	background-image: url(../img/featured/contato.jpg);
+}
+section#featured4.resellers {
+	background-image: url(../img/featured/revendedores.jpg);
+}
+section#featured4.boats::before,
+section#featured4.faq::before,
+section#featured4.contact::before,
+section#featured4.resellers::before {
+	content: "";
+	width: 100%;
+	height: 120px;
+	background: #ffffff;
+	-webkit-clip-path: polygon(50% 99.75%, 100% 0, 100% 100%, 50% 100%, 50% 100%, 0 100%, 0 0);
+	position: absolute;
+	left: 0;
+	bottom: 0;
+}
+section#featured4.boats::after,
+section#featured4.faq::after,
+section#featured4.contact::after,
+section#featured4.resellers::after {
+	content: "";
+	width: 100%;
+	height: 180px;
+	background: #2964cc;
+	-webkit-clip-path: polygon(50% 99.75%, 100% 0, 100% 60%, 50% 100%, 50% 100%, 0 60%, 0 0);
+	position: absolute;
+	top: auto;
+	left: 0;
+	bottom: 0;
+	-webkit-transform: none;
+	-webkit-animation: none;
+}
+section#featured4.sobre {
+	background-image: url(../img/featured/sobre.jpg);
+}
+
+section#featured4 .container {
+	width: 1080px;
+	color: #ffffff;
+	text-align: center;
+	margin: 0 auto;
+	position: relative;
+	z-index: 1;
+}
+
+section#featured4 .tag {
+	color: #2964cc;
+	font: bold 20px/24px "Forza";
+	text-transform: uppercase;
+}
+
+section#featured4 .title {
+	text-transform: uppercase;
+	margin: 15px 0 0 0;
+}
+section#featured4.boats .title h1,
+section#featured4.faq .title h1,
+section#featured4.contact .title h1,
+section#featured4.resellers .title h1 {
+	font: bold 60px/60px "Forza";
+}
+section#featured4 .title::after {
+	content: "";
+	width: 75px;
+	height: 5px;
+	background: #2964cc;
+	display: block;
+	margin: 15px auto 0;
+}
+section#featured4.boats .title::after,
+section#featured4.faq .title::after,
+section#featured4.contact .title::after,
+section#featured4.resellers .title::after {
+	display: none;
+}
+
+section#featured4 .button {
+	width: 204px;
+	text-align: center;
+	margin: 0 auto;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 180px;
+	z-index: 2;
+	-webkit-transition: all .3s ease;
+}
+section#featured4 .button:hover {
+	bottom: 160px;
+}
+section#featured4 .button::before {
+	content: "";
+	width: 2px;
+	height: 180px;
+	background: url(../img/icons/border_v_dotted_bar_blue.svg) no-repeat center center;
+	background-size: cover;
+	margin: 0 auto;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: -180px;
+	-webkit-transition: all .3s ease;
+}
+section#featured4 .button:hover::before {
+	height: 160px;
+	bottom: -160px;
+}
+section#featured4 .button a {
+	color: #ffffff;
+	font: bold 16px/64px "Forza";
+	text-transform: uppercase;
+	border: 2px solid #2964cc;
+	border-radius: 6px;
+	display: inline-block;
+	padding: 0 60px;
+}
+section#featured4 .button:hover a {
+	background: #2964cc;
+}
+
+section#featured4 img {
+	width: 920px;
+	height: auto;
+	display: block;
+	margin: 0 auto;
+}
+section#featured4.small .title {
+	margin: 300px 0 60px 0;
+}
+
+
+
+
+/* slideshow */
+#slideshow {
+	width: 100%;
+	height: 100vh;
+	overflow: hidden;
+	position: relative;
+	z-index: 1;
+}
+#slideshow .slideshow-inner {
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	top: 0;
+	left: 0;
+}
+#slideshow .slides {
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	top: 0;
+	left: 0;
+	z-index: 1;
+}
+#slideshow .slide {
+	width: 100%;
+	height: 100%;
+	display: none;
+	overflow: hidden;
+	opacity: 0;
+	position: absolute;
+	top: 0;
+	left: 0;
+	z-index: 1;
+	-webkit-transition: opacity .6s ease;
+}
+#slideshow .slide.is-active {
+	display: block;
+}
+#slideshow .slide.is-loaded {
+	opacity: 1;
+}
+
+#slideshow .slide .caption {
+	padding: 0 40px;
+}
+
+#slideshow .slide .image-container {
+	width: 100%;
+	height: 100%;
+	background-size: cover;
+	background-position: center;
+	image-rendering: optimizeQuality;
+	position: absolute;
+	top: 0;
+	left: 0;
+	z-index: 1;
+}
+#slideshow .slide .image {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+#slideshow .slide-content {
+	width: 100%;
+	height: 100%;
+	color: #ffffff;
+	text-align: center;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	position: absolute;
+	top: 0;
+	left: 0;
+	z-index: 2;
+	filter: blur(5px);
+}
+
+#slideshow .slide .tag {
+	max-width: 400px;
+	background: url(../img/icons/smoke.svg) no-repeat center top;
+	background-size: auto 30px;
+	font: bold 24px/30px "Messina Sans Condensed";
+	text-transform: uppercase;
+	margin: 0 auto;
+	padding: 40px 0 0 0;
+}
+
+#slideshow .slide .title {
+	max-width: 1600px;
+	margin: 20px auto;
+}
+
+#slideshow .pagination {
+	width: 245px;
+	height: 20px;
+	margin: 0 auto;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 40px;
+	z-index: 2;
+	cursor: default;
+}
+#slideshow .pagination .page {
+	width: 40px;
+	height: 20px;
+	text-indent: 200%;
+	float: left;
+	overflow: hidden;
+	position: relative;
+	z-index: 1;
+	cursor: pointer;
+}
+#slideshow .pagination .page:nth-child(2) {
+	margin: 0 20px;
+}
+
+#slideshow .pagination .page:nth-child(4) {
+	margin: 0 20px;
+}
+#slideshow .pagination .page::before {
+	content: "";
+	width: 100%;
+	height: 2px;
+	background: rgba(255,255,255,.3);
+	display: block;
+	position: absolute;
+	top: 9px;
+	left: 0;
+	-webkit-transition: all .3s cubic-bezier(.37,.01,0,.98);
+}
+#slideshow .pagination .page::after {
+	width: 0;
+	background: #fff;
+	z-index: 2;
+	-webkit-transition: all .3s cubic-bezier(.37,.01,0,.98);
+}
+#slideshow .pagination .page:hover::before,
+#slideshow .pagination .page.is-active::before {
+	background: rgba(255,255,255,1);
+}
+
+
+
+/* boats */
+section#boats {
+	width: 100%;
+	background: #ffffff;
+	border-bottom: 10px solid #2964cc;
+	color: #0f1319;
+	display: grid;
+	padding: 120px 0;
+	position: relative;
+}
+
+section#boats .container {
+	width: 100%;
+	margin: 0 auto;
+	display: flex;
+	flex-direction: column;
+}
+
+section#boats.boats {
+	border: none;
+}
+
+section#boats.boats iframe {
+	width: 960px;
+	height: 600px;
+	margin: 0 auto;
+}
+
+section#boats .title {
+	text-align: center;
+	margin: 0 0 90px 0;
+}
+section#boats .title h2 {
+	font: normal 60px/60px "Forza Book";
+	display: block;
+	margin: 0 0 20px 0;
+}
+
+.filters {
+	width: 100%;
+	border-top: 1px solid rgba(15,19,25,.1);
+	border-bottom: 1px solid rgba(15,19,25,.1);
+	padding: 20px 0;
+	display: inline-block;
+}
+.filters ul li {
+	font: bold 15px/20px "Forza";
+	text-transform: uppercase;
+	float: left;
+	padding: 0 30px;
+	cursor: pointer;
+	opacity: .3;
+	-webkit-transition: all .3s ease;
+}
+.filters ul li:hover,
+.filters ul li.active {
+	opacity: 1;
+}
+
+.boats .show {
+	opacity: 1;
+	visibility: visible;
+	-webkit-transition: all .3s ease;
+}
+.boats .hide {
+	opacity: 0;
+	visibility: hidden;
+	-webkit-transition: all .3s ease;
+}
+
+.boats ul {
+	width: 100%;
+	display: flex;
+	justify-content: center;
+}
+.boats ul li {
+	display: table-cell;
+	width: 400px;
+	height: 240px;
+	border-bottom: 1px solid rgba(15,19,25,.1);
+}
+.boats .item {
+	margin: 50px 0;
+	cursor: pointer;
+}
+.boats .description p {
+	color: #2964CC;
+	font: bold 15px/20px "Forza";
+}
+.boats .description h2 {
+	font: bold 26px/34px "Forza";
+	text-transform: uppercase;
+}
+.boats a .description h2 {
+	color: #0f1319;
+}
+.boats img {
+	width: 360px;
+	height: auto;
+	display: block;
+}
+
+
+
+/* benefits */
+section#benefits {
+	width: 100%;
+	background: #0f1319;
+	color: #ffffff;
+	overflow: hidden;
+	padding: 120px 0 260px 0;
+	position: relative
+}
+section#benefits::after {
+	content: "";
+	width: 100%;
+	height: 180px;
+	background: #2964cc;
+	-webkit-clip-path: polygon(50% 99.75%, 100% 0, 100% 60%, 50% 100%, 50% 100%, 0 60%, 0 0);
+	position: absolute;
+	left: 0;
+	bottom: 0;
+}
+section#benefits::before {
+	content: "";
+	width: 100%;
+	height: 120px;
+	background: #ffffff;
+	-webkit-clip-path: polygon(50% 99.75%, 100% 0, 100% 100%, 50% 100%, 50% 100%, 0 100%, 0 0);
+	position: absolute;
+	left: 0;
+	bottom: 0;
+}
+
+section#benefits .container {
+	width: 1200px;
+	margin: 0 auto;
+}
+
+section#benefits h2 {
+	font: bold 60px/60px "Forza";
+	text-align: center;
+	text-transform: uppercase;
+	display: block;
+	margin: 0 0 90px 0;
+}
+section#benefits h2::after {
+	content: "";
+	width: 75px;
+	height: 5px;
+	background: #2964cc;
+	display: block;
+	margin: 20px auto 0;
+}
+
+section#benefits ul li {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin: 0 0 120px;
+}
+section#benefits ul li:last-child {
+	margin: 0;
+}
+
+section#benefits .content {
+	width: 440px;
+	text-align: center;
+	margin: 0 auto;
+	padding: 0 40px;
+	position: relative;
+	z-index: 1;
+}
+section#benefits .content::before {
+	content: "";
+	width: 360px;
+	height: 2px;
+	background: url(../img/icons/border_dotted_bar_white.svg) no-repeat center center;
+	background-size: cover;
+	position: absolute;
+	top: 50%;
+	left: 98%;
+	z-index: -1;
+}
+section#benefits ul li .right .content::before {
+	left: auto;
+	right: 98%;
+}
+section#benefits .content::after {
+	content: "";
+	width: 660px;
+	height: 660px;
+	background: url(../img/icons/border_dotted_white.svg) no-repeat center center;
+	background-size: cover;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	z-index: -1;
+	-webkit-transform: translate(-50%, -50%);
+	-webkit-animation: rotation 30s infinite linear;
+}
+@-webkit-keyframes rotation {
+	from { -webkit-transform: translate(-50%, -50%) rotate(0deg); }
+	to   { -webkit-transform: translate(-50%, -50%) rotate(359deg); }
+}
+section#benefits .content {
+	display: block;
+}
+section#benefits .content:hover .tag {
+	opacity: 0;
+	-webkit-transform: translateY(40px);
+}
+section#benefits .content:hover .title {
+	-webkit-transform: translateY(-40px) scale(1.1);
+}
+section#benefits .content:hover .title h2::after {
+	width: 75px;
+}
+
+section#benefits ul li .left,
+section#benefits ul li .right {
+	display: contents;
+}
+
+section#benefits ul li .tag {
+	color: #2964cc;
+	font: bold 20px/24px "Forza";
+	text-transform: uppercase;
+	margin: 15px 0;
+	-webkit-transition: all .3s ease;
+}
+section#benefits ul li .title {
+	margin: 5px auto;
+	-webkit-transition: all .5s ease;
+}
+section#benefits ul li .title h2 {
+	color: #ffffff;
+	font: bold 40px/40px "Forza";
+	text-transform: uppercase;
+	margin: 0;
+}
+section#benefits ul li .title h2::after {
+	content: "";
+	width: 40px;
+	height: 3px;
+	background: #2964cc;
+	display: block;
+	margin: 15px auto 0;
+	-webkit-transition: all .5s ease;
+}
+
+section#benefits ul li img {
+	display: block;
+}
+
+
+
+/* group */
+section#group {
+	width: 100%;
+	background: #ffffff;
+	border-bottom: 10px solid #2964cc;
+	overflow: hidden;
+	padding: 120px 0;
+}
+section#group h2 {
+	font: bold 60px/60px "Forza";
+	text-align: center;
+	text-transform: uppercase;
+	display: block;
+	margin: 0 0 90px 0;
+}
+section#group h2::after {
+	content: "";
+	width: 75px;
+	height: 5px;
+	background: #2964cc;
+	display: block;
+	margin: 20px auto 0;
+}
+
+section#group .container {
+	width: 1200px;
+	margin: 0 auto;
+}
+
+section#group ul li {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin: 0 0 120px;
+}
+section#group ul li:last-child {
+	margin: 0;
+}
+
+section#group .content {
+	width: 440px;
+	text-align: center;
+	margin: 0 auto;
+	padding: 0 40px;
+	position: relative;
+	z-index: 1;
+}
+section#group .content::before {
+	content: "";
+	width: 360px;
+	height: 2px;
+	background: url(../img/icons/border_dotted_bar_black.svg) no-repeat center center;
+	background-size: cover;
+	position: absolute;
+	top: 50%;
+	left: 98%;
+	z-index: -1;
+}
+section#group ul li .right .content::before {
+	left: auto;
+	right: 98%;
+}
+section#group .content::after {
+	content: "";
+	width: 660px;
+	height: 660px;
+	background: url(../img/icons/border_dotted_black.svg) no-repeat center center;
+	background-size: cover;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	z-index: -1;
+	-webkit-transform: translate(-50%, -50%);
+	-webkit-animation: rotation 30s infinite linear;
+}
+@-webkit-keyframes rotation {
+	from { -webkit-transform: translate(-50%, -50%) rotate(0deg); }
+	to   { -webkit-transform: translate(-50%, -50%) rotate(359deg); }
+}
+section#group .content a {
+	display: block;
+}
+section#group .content a:hover .tag {
+	opacity: 0;
+	-webkit-transform: translateY(40px);
+}
+section#group .content a:hover .title {
+	-webkit-transform: translateY(-40px) scale(1.1);
+}
+section#group .content a:hover .title h2::after {
+	width: 75px;
+}
+
+section#group ul li .left,
+section#group ul li .right {
+	display: contents;
+}
+
+section#group ul li .tag {
+	color: #2964cc;
+	font: bold 20px/24px "Forza";
+	text-transform: uppercase;
+	margin: 15px 0;
+	-webkit-transition: all .3s ease;
+}
+section#group ul li .title {
+	margin: 5px auto;
+	-webkit-transition: all .5s ease;
+}
+section#group ul li .title h2 {
+	color: #172126;
+	font: bold 40px/40px "Forza";
+	text-transform: uppercase;
+	margin: 0;
+}
+section#group ul li .title h2::after {
+	content: "";
+	width: 40px;
+	height: 3px;
+	background: #2964cc;
+	display: block;
+	margin: 15px auto 0;
+	-webkit-transition: all .5s ease;
+}
+
+section#group ul li img {
+	display: block;
+}
+
+
+
+/* infos */
+section#infos {
+	width: 100%;
+	padding: 120px 0;
+	position: relative;
+}
+
+section#infos.boats {
+	padding: 180px 0 120px 0;
+}
+section#infos.boats::after {
+	content: "";
+	width: 100%;
+	height: 180px;
+	background: #2964cc;
+	-webkit-clip-path: polygon(50% 99.75%, 100% 0, 100% 60%, 50% 100%, 50% 100%, 0 60%, 0 0);
+	position: absolute;
+	left: 0;
+	bottom: -80px;
+	z-index: 1;
+}
+
+section#infos .container {
+	width: 1200px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	margin: 0 auto;
+}
+
+section#infos h2 {
+	font: bold 60px/60px "Forza";
+	text-align: center;
+	text-transform: uppercase;
+	display: block;
+	margin: 0 0 80px 0;
+}
+section#infos h2::after {
+	content: "";
+	width: 75px;
+	height: 5px;
+	background: #2964cc;
+	display: block;
+	margin: 20px auto 0;
+}
+section#infos.boats h2 {
+	font: normal 60px/60px "Forza Book";
+	text-align: center;
+	text-transform: none;
+}
+section#infos.boats h2::after {
+	display: none;
+}
+
+section#infos .text {
+	width: 780px;
+	text-align: center;
+	margin: 0 auto;
+}
+section#infos.boats .text {
+	width: 80%;
+}
+section#infos.boats .text .left,
+section#infos.boats .text .right {
+	width: 50%;
+	float: left;
+	padding: 0 40px;
+	text-align: left;
+}
+section#infos.boats .text p {
+	font-size: 24px;
+	line-height: 40px;
+}
+
+section#infos .links {
+	width: 100%;
+	margin: 90px 0;
+}
+section#infos .links ul li {
+	width: 400px;
+	height: 260px;
+	background: url(../img/links/01.jpg) no-repeat center center;
+	background-size: cover;
+	float: left;
+	position: relative;
+}
+section#infos .links ul li:nth-child(2) {
+	background-image: url(../img/links/02.jpg);
+}
+section#infos .links ul li:nth-child(3) {
+	background-image: url(../img/links/03.jpg);
+}
+section#infos .links ul li .caption {
+	width: 100%;
+	height: 100%;
+	background: rgb(0,0,20);
+	background: linear-gradient(180deg, rgba(0,0,20,0) 0%, rgba(0,0,20,1) 100%);
+	position: absolute;
+	left: 0;
+	bottom: 0;
+}
+section#infos .links ul li .caption span {
+	background: url(../img/icons/arrow_right_small.svg) no-repeat center right;
+	color: #ffffff;
+	font: bold 20px/20px "Forza";
+	text-transform: uppercase;
+	padding: 0 25px 0 0;
+	position: absolute;
+	left: 40px;
+	bottom: 40px;
+	-webkit-transition: all .3s ease;
+}
+section#infos .links ul li .caption:hover span {
+	-webkit-transform: scale(1.1);
+}
+
+section#infos .button {
+	margin: 0 auto;
+}
+section#infos .button a {
+	color: #2964cc;
+	font: bold 16px/64px "Forza";
+	text-transform: uppercase;
+	border: 2px solid #2964cc;
+	border-radius: 6px;
+	display: inline-block;
+	padding: 0 60px;
+}
+section#infos .button a:hover {
+	color: #ffffff;
+	background: #2964cc;
+}
+
+section#infos.boats .button_dotted {
+	margin: 80px auto 0 auto;
+	justify-content: center;
+    display: flex;
+}
+section#infos.boats .button_dotted a {
+	width: 84px;
+	height: 200px;
+	background: url(../img/icons/scroll_blue.svg) no-repeat center bottom;
+	background-size: cover;
+	text-indent: 200%;
+	display: block;
+	overflow: hidden;
+}
+
+
+
+/* video */
+section#video {
+	width: 100%;
+	height: 900px;
+	background: url(../img/video/home.jpg) no-repeat center center;
+	background-size: cover;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	position: relative;
+	clip-path: polygon(100% 0, 100% 85%, 50% 100%, 0 85%, 0 0);
+}
+section#video::after {
+	content: "";
+	width: 100%;
+	height: 100%;
+	background: rgb(0,0,20);
+	background: linear-gradient(180deg, rgba(0,0,20,0.14609593837535018) 0%, rgba(0,0,20,1) 100%);
+	position: absolute;
+	left: 0;
+	bottom: 0;
+}
+
+section#video .container {
+	width: 820px;
+	color: #ffffff;
+	text-align: center;
+	margin: 0 auto;
+	position: relative;
+	z-index: 1;
+}
+
+section#video .tag {
+	color: #ffffff;
+	font: bold 20px/24px "Forza";
+	text-transform: uppercase;
+}
+
+section#video .title {
+	text-transform: uppercase;
+	margin: 15px 0 0 0;
+}
+section#video .title::after {
+	content: "";
+	width: 75px;
+	height: 5px;
+	background: #2964cc;
+	display: block;
+	margin: 15px auto 0;
+}
+section#video .title h1 {
+	font: bold 60px/60px "Forza";
+}
+
+section#video a.button {
+	width: 85px;
+	height: 85px;
+	background: url(../img/icons/play.svg) no-repeat center center;
+	background-size: cover;
+	display: inline-block;
+	margin: 40px auto 0 auto;
+	-webkit-transition: all .3s ease;
+}
+section#video a.button:hover {
+	-webkit-transform: scale(1.2);
+}
+
+
+
+
+/* slide */
+section#slide {
+	width: 100%;
+	height: 900px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	position: relative;
+	clip-path: polygon(50% 8.8%, 100% 0, 100% 100%, 0 100%, 0 0);
+}
+
+section#slide .slick-slider {
+	display: block;
+	position: relative;
+	touch-action: pan-y;
+	-khtml-user-select: none;
+	-webkit-user-select: none;
+	-webkit-touch-callout: none;
+	-webkit-tap-highlight-color: transparent;
+}
+section#slide .slick-list {
+	position: relative;
+	display: block;
+	overflow: hidden;
+}
+section#slide .slick-list:focus {
+	outline: none;
+}
+section#slide .slick-list.dragging {
+	cursor: pointer;
+	cursor: hand;
+}
+section#slide .slick-slider .slick-track,
+section#slide .slick-slider .slick-list {
+	-webkit-transform: translate3d(0, 0, 0);
+}
+section#slide .slick-track {
+	display: block;
+	position: relative;
+	top: 0;
+	left: 0;
+}
+section#slide .slick-track:before,
+section#slide .slick-track:after {
+	content: "";
+	display: table;
+}
+section#slide .slick-track:after {
+	clear: both;
+}
+section#slide .slick-loading .slick-track {
+	visibility: hidden;
+}
+section#slide .slick-slide {
+	height: 100%;
+	min-height: 1px;
+	display: none;
+	float: left;
+}
+section#slide [dir="rtl"] .slick-slide {
+	float: right;
+}
+section#slide .slick-slide img {
+	display: block;
+}
+section#slide .slick-slide.slick-loading img {
+	display: none;
+}
+section#slide .slick-slide.dragging img {
+	pointer-events: none;
+}
+section#slide .slick-initialized .slick-slide {
+	display: block;
+}
+section#slide .slick-loading .slick-slide {
+	visibility: hidden;
+}
+section#slide .slick-vertical .slick-slide {
+	height: auto;
+	border: 1px solid transparent;
+	display: block;
+}
+section#slide .slick-arrow.slick-hidden {
+	display: none;
+}
+section#slide .slider--item {
+	width: 100vw;
+	height: 900px;
+	background-repeat: no-repeat;
+	background-position: center center;
+	background-size: cover;
+}
+section#slide .slider--item2 {
+	width: 100vw;
+	height: 900px;
+	background-repeat: no-repeat;
+	background-position: center center;
+	background-size: auto;
+}
+section#slide .slick-slide {
+	position: relative;
+	outline: none;
+	z-index: 1;
+}
+section#slide .slick-slide.slick-current {
+	z-index: 2;
+}
+section#slide .slick-arrow {
+	width: 170px;
+	height: 100%;
+	background-color: rgba(255,255,255,0);
+	text-indent: -9999px;
+	border: none;
+	outline: none;
+	position: absolute;
+	top: 0;
+	z-index: 999;
+	cursor: pointer;
+}
+section#slide .slick-arrow::before {
+	content: "";
+	width: 150px;
+	height: 150px;
+	display: block;
+	position: absolute;
+	top: 50%;
+	-webkit-transform: translateY(-50%);
+	-webkit-transition: all .3s ease-in-out;
+}
+section#slide .slick-arrow.slick-prev {
+	left: 0;
+}
+section#slide .slick-arrow.slick-prev::before {
+	background: url(../img/icons/arrow_left.svg) no-repeat center center;
+	background-size: cover;
+	left: 0px;
+}
+section#slide .slick-arrow.slick-prev:hover::before {
+	left: 20px;
+}
+section#slide .slick-arrow.slick-next {
+	right: 0;
+}
+section#slide .slick-arrow.slick-next::before {
+	background: url(../img/icons/arrow_right.svg) no-repeat center center;
+	background-size: cover;
+	right: 0px;
+}
+section#slide .slick-arrow.slick-next:hover::before {
+	right: 20px;
+}
+section#slide .slick-dots {
+	width: 100%;
+	text-align: center;
+	position: absolute;
+	bottom: 40px;
+}
+section#slide .slick-dots li {
+	display: inline-block;
+	vertical-align: middle;
+	margin: 0 10px;
+}
+section#slide .slick-dots li.slick-active button {
+	background-color: #ffffff;
+}
+section#slide .slick-dots li.slick-active button:hover {
+	background-color: #ffffff;
+}
+section#slide .slick-dots li button {
+	width: 15px;
+	height: 15px;
+	background-color: rgba(255,255,255,0);
+	border: 1px solid #ffffff;
+	border-radius: 100%;
+	text-indent: -9999px;
+	outline: none;
+	display: block;
+	cursor: pointer;
+	-webkit-transition: all .3s ease;
+}
+
+
+
+/* contacts */
+section#contacts {
+	width: 100%;
+	border-bottom: 10px solid #2964cc;
+	overflow: hidden;
+	padding: 120px 0;
+}
+
+section#contacts .container {
+	width: 1500px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	margin: 0 auto;
+}
+
+section#contacts h2 {
+	font: bold 60px/60px "Forza";
+	text-align: center;
+	text-transform: uppercase;
+	display: block;
+	margin: 0 0 50px 0;
+}
+section#contacts h2::after {
+	content: "";
+	width: 75px;
+	height: 5px;
+	background: #2964cc;
+	display: block;
+	margin: 20px auto 0;
+}
+
+section#contacts .links {
+	width: 100%;
+	margin: 90px 0;
+}
+section#contacts .links ul li {
+	width: 400px;
+	height: 80px;
+	background: #ffffff;
+	border: 1px solid #E6E6E6;
+	float: left;
+	position: relative;
+}
+section#contacts .links ul li:nth-child(2) {
+	border-left: none;
+	border-right: none;
+}
+
+section#contacts .links ul li a {
+	height: 100%;
+	display: block;
+}
+
+section#contacts .links ul li span {
+	background: url(../img/icons/arrow_right_small.svg) no-repeat center right;
+	color: #0F1319;
+	font: bold 20px/20px "Forza";
+	text-transform: uppercase;
+	padding: 0 25px 0 0;
+	position: absolute;
+	left: 40px;
+	bottom: 30px;
+	-webkit-transition: all .3s ease;
+}
+section#contacts .links ul li:hover span {
+	-webkit-transform: scale(1.1);
+}
+
+
+
+/* promo */
+section#promo {
+	width: 100%;
+	height: 2160px;
+	background: url(../img/featured/promo.jpg) no-repeat center center;
+	background-size: cover;
+	color: #ffffff;
+	position: relative;
+}
+section#promo::before {
+	content: "";
+	width: 100%;
+	height: 120px;
+	background: #ffffff;
+	-webkit-clip-path: polygon(50% 99.75%, 100% 0, 100% 100%, 50% 100%, 50% 100%, 0 100%, 0 0);
+	position: absolute;
+	left: 0;
+	bottom: 0;
+}
+section#promo::after {
+	content: "";
+	width: 100%;
+	height: 180px;
+	background: #2964cc;
+	-webkit-clip-path: polygon(50% 99.75%, 100% 0, 100% 60%, 50% 100%, 50% 100%, 0 60%, 0 0);
+	position: absolute;
+	top: auto;
+	left: 0;
+	bottom: 0;
+	-webkit-transform: none;
+	-webkit-animation: none;
+}
+
+section#promo .featured {
+	width: 100%;
+	height: 1080px;
+	position: relative;
+}
+
+section#promo .button {
+	width: 204px;
+	text-align: center;
+	margin: 0 auto;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 180px;
+	z-index: 2;
+	-webkit-transition: all .3s ease;
+}
+section#promo .button:hover {
+	bottom: 160px;
+}
+section#promo .button::before {
+	content: "";
+	width: 2px;
+	height: 180px;
+	background: url(../img/icons/border_v_dotted_bar_white.svg) no-repeat center center;
+	background-size: cover;
+	margin: 0 auto;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: -180px;
+	-webkit-transition: all .3s ease;
+}
+section#promo .button:hover::before {
+	height: 160px;
+	bottom: -160px;
+}
+section#promo .button a {
+	color: #ffffff;
+	font: bold 16px/64px "Forza";
+	text-transform: uppercase;
+	border: 2px solid #ffffff;
+	border-radius: 6px;
+	display: inline-block;
+	padding: 0 60px;
+}
+section#promo .button:hover a {
+	background: #ffffff;
+	color: #2964cc;
+}
+
+section#promo .infos {
+	width: 100%;
+	height: 1080px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+
+section#promo .container {
+	width: 1200px;
+	margin: 0 auto;
+}
+
+section#promo .infos h2 {
+	font: normal 60px/60px "Forza Book";
+	text-align: center;
+	display: block;
+	margin: 0 0 50px 0;
+}
+
+section#promo .infos .text {
+	width: 780px;
+	text-align: center;
+	margin: 0 auto;
+}
+
+section#promo .infos .button_dotted {
+	display: table;
+	margin: 160px auto 0 auto;
+}
+section#promo .infos .button_dotted a {
+	width: 84px;
+	height: 200px;
+	background: url(../img/icons/scroll_white.svg) no-repeat center bottom;
+	background-size: cover;
+	text-indent: 200%;
+	display: block;
+	overflow: hidden;
+}
+
+
+
+/* how */
+section#how {
+	width: 100%;
+	height: 100vh;
+	background: #ffffff;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	padding: 120px 0;
+	overflow: hidden;
+}
+
+section#how .content {
+	width: 440px;
+	text-align: center;
+	margin: 0 auto;
+	position: relative;
+	z-index: 1;
+}
+section#how .content::after {
+	content: "";
+	width: 840px;
+	height: 840px;
+	background: url(../img/icons/border_dotted_black.svg) no-repeat center center;
+	background-size: cover;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	z-index: -1;
+	-webkit-transform: translate(-50%, -50%);
+	-webkit-animation: rotation 30s infinite linear;
+}
+@-webkit-keyframes rotation {
+	from { -webkit-transform: translate(-50%, -50%) rotate(0deg); }
+	to   { -webkit-transform: translate(-50%, -50%) rotate(359deg); }
+}
+section#how .content a {
+	color: #0f1319;
+	display: block;
+}
+section#how .content a:hover .tag {
+	opacity: 0;
+	-webkit-transform: translateY(40px);
+}
+section#how .content a:hover .title {
+	-webkit-transform: translateY(-40px) scale(1.1);
+}
+section#how .content a:hover .title h2::after {
+	width: 75px;
+}
+
+section#how .tag {
+	color: #2964cc;
+	font: bold 20px/24px "Forza";
+	text-transform: uppercase;
+	margin: 15px 0;
+	-webkit-transition: all .3s ease;
+}
+section#how .title {
+	margin: 5px auto;
+	-webkit-transition: all .5s ease;
+}
+section#how .title h2 {
+	color: #0f1319;
+	font: bold 40px/40px "Forza";
+	text-transform: uppercase;
+	margin: 0;
+}
+section#how .title h2::after {
+	content: "";
+	width: 40px;
+	height: 3px;
+	background: #2964cc;
+	display: block;
+	margin: 15px auto 0;
+	-webkit-transition: all .5s ease;
+}
+section#how .text {
+	margin: 15px 0 0 0;
+}
+
+
+
+/* product */
+section#product {
+	width: 100%;
+	background: #0f1319;
+	border-bottom: 10px solid #2964cc;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	padding: 120px 0;
+	overflow: hidden;
+}
+
+section#product .container {
+	width: 1200px;
+	margin: 0 auto;
+}
+
+section#product .image {
+	width: 100%;
+	position: relative;
+}
+section#product .image img {
+	width: 100%;
+	display: block;
+	margin: 0 auto;
+}
+
+section#product .image .caption {
+	width: 480px;
+	background: rgba(15,19,25,.9);
+	color: #ffffff;
+	text-align: center;
+	padding: 160px 50px;
+	position: absolute;
+	top: 50%;
+	right: 60px;
+	-webkit-transform: translateY(-50%);
+}
+section#product .tag {
+	color: #2964cc;
+	font: bold 20px/24px "Forza";
+	text-transform: uppercase;
+	margin: 15px 0;
+	-webkit-transition: all .3s ease;
+}
+section#product .title {
+	margin: 5px auto;
+	-webkit-transition: all .5s ease;
+}
+section#product .title h2 {
+	font: bold 40px/40px "Forza";
+	text-transform: uppercase;
+	margin: 0;
+}
+section#product .title h2::after {
+	content: "";
+	width: 40px;
+	height: 3px;
+	background: #2964cc;
+	display: block;
+	margin: 15px auto 0;
+	-webkit-transition: all .5s ease;
+}
+section#product .text {
+	margin: 15px 0 0 0;
+}
+
+
+
+/* sobre */
+section#sobre {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	padding: 200px 0 120px 0;
+}
+
+section#sobre .container {
+	width: 920px;
+	margin: 0 auto;
+}
+
+section#sobre .text span {
+	font: bold 30px/40px "Forza";
+	text-transform: uppercase;
+	display: inline-block;
+	margin: 0 0 20px 0;
+}
+section#sobre .text span::after {
+	content: "";
+	width: 40px;
+	height: 3px;
+	background: #2964cc;
+	display: block;
+}
+
+section#sobre .text p {
+	margin: 0 0 20px 0;
+}
+section#sobre .strong{
+	font: bold 24px;
+}
+
+
+
+/* equip */
+section#equip {
+	width: 100%;
+	height: 100vh;
+	background: url(../img/featured/equipe.jpg) no-repeat center center;
+	background-size: cover;
+	border-bottom: 10px solid #2964cc;
+	position: relative;
+}
+
+section#equip .container {
+	color: #ffffff;
+	position: absolute;
+	left: 60px;
+	bottom: 60px;
+	z-index: 1;
+}
+
+section#equip .tag {
+	font: bold 20px/40px "Forza";
+	text-transform: uppercase;
+	display: inline-block;
+	margin: 0 0 20px 0;
+}
+section#equip .tag::after {
+	content: "";
+	width: 40px;
+	height: 3px;
+	background: #2964cc;
+	display: block;
+}
+
+section#equip .title h1 {
+	font: 300 40px/40px "Forza";
+}
+
+
+
+/* faq */
+section#faq {
+	width: 100%;
+	background: #0f1319;
+	color: #ffffff;
+	padding: 120px 0;
+	position: relative;
+}
+
+section#faq .container {
+	width: 1200px;
+	margin: 0 auto;
+}
+
+section#faq .title {
+	text-align: center;
+	margin: 0 0 90px 0;
+}
+section#faq .title h2 {
+	font: 300 60px/70px "Forza";
+	display: block;
+}
+
+section#faq ul {
+	border: 1px solid rgba(255,255,255,.1);
+}
+section#faq ul li {
+	border-bottom: 1px solid rgba(255,255,255,.1);
+	padding: 0 30px;
+}
+section#faq ul li.active {
+	background: rgba(255,255,255,.1);
+	transition: all .6s ease;
+}
+section#faq ul li .question {
+	color: #2964cc;
+	font: bold 18px/80px "Forza";
+	text-transform: uppercase;
+	position: relative;
+	cursor: pointer;
+}
+section#faq ul li .answer {
+	max-height: 0;
+	padding: 0 120px 0 0;
+	overflow: hidden;
+	transition: all .6s ease;
+}
+section#faq ul li.active .answer {
+	max-height: 240px !important;
+	padding-bottom: 60px;
+	transition: all .6s ease;
+}
+section#faq ul li .more {
+	width: 60px;
+	height: 60px;
+	position: absolute;
+	top: 10px;
+	right: 0;
+	z-index: 1;
+}
+section#faq ul li .more:before,
+section#faq ul li .more:after {
+	content: "";
+	width: 20px;
+	height: 2px;
+	background: #ffffff;
+	position: absolute;
+	top: 50%;
+    left: calc(50% - 10px);
+	transition: transform .3s ease;
+}
+section#faq ul li .more:after {
+	transform-origin: center;
+}
+section#faq ul li .more.collapsed:after {
+	transform: rotate(90deg);
+}
+section#faq ul li .more.collapsed:before {
+	transform: rotate(180deg);
+}
+
+
+
+/* contact */
+section#contact {
+	width: 100%;
+	background: #0f1319;
+	color: #ffffff;
+	padding: 120px 0;
+	position: relative;
+}
+
+section#contact .container {
+	width: 720px;
+	margin: 0 auto;
+}
+
+section#contact .title {
+	text-align: center;
+	margin: 0 0 90px 0;
+}
+section#contact .title h2 {
+	font: 300 60px/70px "Forza";
+	display: block;
+}
+
+section#contact .form p {
+	color: #ffffff;
+	font: bold 16px/60px "Forza";
+	text-transform: uppercase;
+}
+
+section#contact .form li {
+	margin: 0 0 20px 0;
+}
+section#contact .form li:last-child {
+	margin: 0;
+}
+
+section#contact .form li input {
+	width: 100%;
+	background: transparent;
+	border: 1px solid rgba(255,255,255,.1);
+	border-radius: 6px;
+	padding: 20px 40px;
+}
+section#contact .form li input:focus {
+	color: #ffffff;
+	outline: none;
+}
+section#contact .form li input::placeholder {
+	color: #ffffff;
+	opacity: .2;
+}
+section#contact .form li input:focus::placeholder {
+	opacity: 1;
+}
+
+section#contact .form li .button_send {
+	background: #2964cc;
+	border-radius: 6px;
+	color: #ffffff;
+	font: bold 16px/64px "Forza";
+	text-transform: uppercase;
+	display: inline-block;
+	margin: 20px 0 0 0;
+	padding: 0 60px;
+	cursor: pointer;
+}
+section#contact .form li .button_send:hover {
+	-webkit-transform: scale(1.1);
+}
+
+section#contact .tabs {
+	width: 100%;
+	height: 800px;
+	display: flex;
+	justify-content: center;
+	position: relative;
+}
+section#contact .tabs::before,
+section#contact .tabs::after {
+	content: "";
+	display: table;
+}
+section#contact .tabs::after {
+	clear: both;
+}
+section#contact .tab {
+	float: left;
+}
+section#contact .tab-switch {
+	display: none;
+}
+
+section#contact .tab-label {
+	color: rgba(255,255,255,.2);
+	font: bold 16px/60px "Forza";
+	text-transform: uppercase;
+	border-top: 2px solid rgba(255,255,255,.1);
+	border-bottom: 2px solid rgba(255,255,255,0);
+	display: block;
+	padding: 0 60px;
+	cursor: pointer;
+	-webkit-transition: all .3s;
+}
+section#contact .tab-switch:checked + .tab-label {
+	color: #2964cc;
+	border-top: 2px solid rgba(255,255,255,0);
+	border-bottom: 2px solid #2964cc;
+	z-index: 1;
+	-webkit-transition: all .3s;
+}
+
+section#contact .tab-content {
+	width: 100%;
+	position: absolute;
+	top: 104px;
+	left: 0;
+	opacity: 0;
+	z-index: 1;
+	-webkit-transition: all .3s;
+}
+
+section#contact .tab-switch:checked + label + .tab-content {
+	opacity: 1;
+	z-index: 2;
+	-webkit-transition: all .3s;
+}
+
+
+
+/* map */
+section#map {
+	width: 100%;
+	border-bottom: 10px solid #2964cc;
+	text-align: center;
+	overflow: hidden;
+	padding: 120px 0;
+}
+
+section#map .container {
+	width: 1200px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	margin: 0 auto;
+}
+
+section#map h2 {
+	font: bold 60px/60px "Forza";
+	text-transform: uppercase;
+	display: block;
+	margin: 0 0 30px 0;
+}
+section#map h2::after {
+	content: "";
+	width: 75px;
+	height: 5px;
+	background: #2964cc;
+	display: block;
+	margin: 20px auto 0;
+}
+
+section#map p.subtitle {
+	font: 300 30px/38px "Forza";
+	display: block;
+	margin: 0 0 40px 0;
+}
+
+section#map .map iframe {
+	width: 1200px;
+	height: 675px;
+}
+
+section#map .phones span {
+	background: url(../img/icons/map_black.svg) no-repeat center left;
+	font: 300 30px/38px "Forza";
+	display: inline-block;
+	margin: 40px 0;
+	padding: 0 0 0 40px;
+}
+section#map p.bold {
+	font: bold 20px/38px "Forza";
+	text-transform: uppercase;
+	display: block;
+}
+section#map p a {
+	color: #2964cc;
+}
+
+
+
+/* reseller */
+section#reseller {
+	width: 100%;
+	background: #0f1319;
+	color: #ffffff;
+	padding: 120px 0 60px 0;
+	position: relative;
+}
+
+section#reseller .container {
+	width: 1140px;
+	margin: 0 auto;
+}
+
+section#reseller .title {
+	text-align: center;
+	margin: 0 0 90px 0;
+}
+section#reseller .title h2 {
+	font: 300 60px/70px "Forza";
+	display: block;
+}
+
+section#reseller .resellers_list {
+	display: inline-block;
+	margin: 60px 0 0 0;
+}
+
+section#reseller .dealer {
+	width: 360px;
+	background: #ffffff;
+	border-radius: 5px;
+	border-bottom: 4px solid #2964cc;
+	color: #0f1319;
+	text-align: center;
+	margin: 10px;
+	padding: 40px 0;
+	float: left;
+}
+section#reseller .dealer:nth-child(2),
+section#reseller .dealer:nth-child(5) {
+	position: relative;
+	top: -60px;
+}
+section#reseller .dealer img {
+	display: inline-block;
+}
+section#reseller .dealer a {
+	color: #0f1319;
+	font: bold 18px/30px "Forza";
+}
+
+
+
+/* footer */
+footer {
+	width: 100%;
+	background: #0f1319;
+	color: #ffffff;
+	text-align: center;
+	padding: 120px 0 60px 0;
+}
+
+footer .container {
+	width: 1200px;
+	margin: 0 auto;
+}
+
+footer .logo {
+	width: 206px;
+	margin: 0 auto;
+}
+footer .logo img {
+	width: 100%;
+	height: auto;
+	display: block;
+}
+
+footer ul.menu_footer {
+	display: inline-block;
+	margin: 80px 0 10px 0;
+}
+footer ul.menu_footer li {
+	float: left;
+	margin: 0 25px;
+}
+footer ul.menu_footer li a {
+	color: #ffffff;
+	font: bold 20px/40px "Forza";
+	text-transform: uppercase;
+	display: block;
+}
+footer ul.menu_footer li a:hover {
+	-webkit-transform: scale(1.1);
+}
+
+footer ul.submenu_footer {
+	display: inline-block;
+}
+footer ul.submenu_footer li {
+	float: left;
+	margin: 0 15px;
+}
+footer ul.submenu_footer li a {
+	color: #555F64;
+	font-size: 20px;
+	display: block;
+}
+footer ul.submenu_footer li a:hover {
+	color: #ffffff;
+}
+
+footer ul.social {
+	width: 150px;
+	height: 30px;
+	display: block;
+	margin: 40px auto;
+}
+footer ul.social li {
+	width: 30px;
+	height: 30px;
+	text-indent: 1000%;
+	float: left;
+	overflow: hidden;
+}
+footer ul.social li:nth-child(2) {
+	margin: 0 30px;
+}
+footer ul.social li a {
+	width: 100%;
+	height: 100%;
+	background: url(../img/icons/social_facebook.svg) no-repeat center center;
+	background-size: auto 18px;
+	display: block;
+	opacity: .6
+}
+footer ul.social li:nth-child(2) a {
+	background-image: url(../img/icons/social_instagram.svg);
+}
+footer ul.social li:nth-child(3) a {
+	background-image: url(../img/icons/social_youtube.svg);
+}
+footer ul.social li a:hover {
+	opacity: 1;
+	-webkit-transform: scale(1.1);
+}
+
+footer .credit {
+	width: 90px;
+	margin: 0 auto;
+}
+footer .credit img {
+	width: auto;
+	height: 10px;
+	display: block;
+}
+
+
+
+#aviso {
+	width: 100%;
+	height: 100vh;
+	background: url(../img/featured/aviso.jpg) no-repeat center center;
+	background-size: cover;
+	display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+#aviso .container {
+    width: 1200px;
+    color: #ffffff;
+    text-align: center;
+    margin: 0 auto;
+}
+#aviso .logo {
+    width: auto;
+    height: 80px;
+    margin: 0 auto;
+}
+#aviso h1 {
+    text-transform: uppercase;
+	letter-spacing: -3px;
+	margin: 30px 0 0 0;
+}
+#aviso .tag {
+    font: bold 24px/40px "Forza";
+    text-transform: uppercase;
+    margin: 20px 0 40px 0;
+}
+a.wpp_aviso {
+    width: 70px;
+    height: 70px;
+    background: url(../img/icons/wpp.svg) no-repeat center center;
+    background-size: cover;
+    text-indent: 200%;
+    white-space: nowrap;
+    overflow: hidden;
+    margin: 0 auto;
+}
+/* 
+Tooltip events */
+
+
+.wrapper {
+	text-transform: uppercase;
+	background: #ececec;
+	color: #555;
+	cursor: help;
+	font-family: "Gill Sans", Impact, sans-serif;
+	font-size: 20px;
+	margin: 100px 75px 10px 75px;
+	padding: 15px 20px;
+	position: relative;
+	text-align: center;
+	width: 400px;
+	-webkit-transform: translateZ(0); /* webkit flicker fix */
+	-webkit-font-smoothing: antialiased; /* webkit text rendering fix */
+	}
+	
+	.wrapper .tooltip {
+	background: #000000;
+	bottom: 100%;
+	color: #fff;
+	display: flex;
+	left: 0px;
+	margin-bottom: 10px;
+	opacity: 0;
+	padding: 25px;
+	pointer-events: none;
+	position: absolute;
+	width: 100%;
+	-webkit-transform: translateY(10px);
+	  -moz-transform: translateY(10px);
+	  -ms-transform: translateY(10px);
+	   -o-transform: translateY(10px);
+		transform: translateY(10px);
+	-webkit-transition: all .25s ease-out;
+	  -moz-transition: all .25s ease-out;
+	  -ms-transition: all .25s ease-out;
+	   -o-transition: all .25s ease-out;
+		transition: all .25s ease-out;
+	-webkit-box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.28);
+	  -moz-box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.28);
+	  -ms-box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.28);
+	   -o-box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.28);
+		box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.28);
+	}
+	
+	/* This bridges the gap so you can mouse into the tooltip without it disappearing */
+	.wrapper .tooltip:before {
+	bottom: -20px;
+	content: " ";
+	display: block;
+	height: 20px;
+	left: 0;
+	position: absolute;
+	width: 100%;
+	}
+	
+	/* CSS Triangles - see Trevor's post */
+	.wrapper .tooltip:after {
+	border-left: solid transparent 10px;
+	border-right: solid transparent 10px;
+	border-top: solid #0264C7 10px;
+	bottom: -10px;
+	content: " ";
+	height: 0;
+	left: 50%;
+	margin-left: -13px;
+	position: absolute;
+	width: 0;
+	}
+	
+	.wrapper:hover .tooltip {
+	opacity: 1;
+	pointer-events: auto;
+	-webkit-transform: translateY(0px);
+	  -moz-transform: translateY(0px);
+	  -ms-transform: translateY(0px);
+	   -o-transform: translateY(0px);
+		transform: translateY(0px);
+	}
+	
+	/* IE can just show/hide with no transition */
+	.lte8 .wrapper .tooltip {
+	display: none;
+	}
+	
+	.lte8 .wrapper:hover .tooltip {
+	display: block;
+	}
+
+
+	/* Style the tab */
+.tab {
+	overflow: hidden;
+	border: 1px solid #202124;
+	background-color: #ffffff;
+	border-radius: 10px;
+	font-weight: bold;
+	font: normal 26px/30px "Forza Book"; text-shadow: 0px 0px 2px rgba(0,0,0,0.6);
+  }
+  
+  /* Style the buttons inside the tab */
+  .tab button {
+	background-color: inherit;
+	float: left;
+	border: none;
+	outline: none;
+	cursor: pointer;
+	padding: 14px 16px;
+	transition: 0.3s;
+	font-size: 24px;
+  }
+  
+  /* Change background color of buttons on hover */
+  .tab button:hover {
+	background-color: #fff;;
+	border-radius: 4px;
+  }
+  
+  /* Create an active/current tablink class */
+  .tab button.active {
+	background-color: #2964cc;
+  }
+  
+  /* Style the tab content */
+  .tabcontent {
+	display: none;
+	padding: 4px 35px;
+	border: 1px solid #202124;
+	border-top: none;
+	border-radius: 10px;
+  }
+
+  .tabcontent a {
+	font-size: 20px;
+	text-align: center;
+  }
+
+  .tabcontent img {
+	width: 80%;
+  }
+  
+  /* Style the close button */
+  .topright {
+	float: right;
+	cursor: pointer;
+	font-size: 28px;
+  }
+  
+  .topright:hover {color: rgb(17, 8, 99);}

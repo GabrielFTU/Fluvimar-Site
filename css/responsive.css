@@ -1,0 +1,1457 @@
+/*------------------------------------------------------------------------*/
+/*  1500px                                                                */
+/*------------------------------------------------------------------------*/
+@media only screen and (max-width : 2500px) {
+	.produto-slide section#slide .slick-arrow::before {
+		width: 75px;
+		height: 75px;
+	}
+}
+
+@media only screen and (max-width : 1500px) {
+
+	body {
+		font: normal 16px/26px "Maison Neue";
+		color: #0f1319;
+		overflow-x: hidden;
+	}
+
+	/* title */
+	h1 { font: bold 54px/54px "Forza"; }
+	h2 { font: normal 28px/30px "Forza Book"; }
+	h4 { font: normal 20px/22px "Forza Book"; }
+
+	header {
+		height: 90px;
+		padding: 20px 0;
+	}
+	header .container {
+		width: 1200px;
+	}
+	header .logo {
+		width: 280px;
+	}
+	header ul:first-child li {
+		margin: 0 40px 0 0;
+	}
+	header ul li a {
+		font: bold 14px/50px "Forza";
+	}
+
+	section#featured::after {
+		width: 1200px;
+		height: 1200px;
+	}
+	section#featured .container {
+		width: 780px;
+	}
+	section#featured .tag {
+		font: bold 16px/20px "Forza";
+	}
+	section#featured .button {
+		width: 160px;
+		bottom: 120px;
+	}
+	section#featured .button::before {
+		height: 120px;
+		bottom: -120px;
+	}
+	section#featured .button a {
+		font: bold 14px/54px "Forza";
+		padding: 0 40px;
+	}
+	section#featured .button:hover::before {
+		height: 140px;
+		bottom: -140px;
+	}
+	section#featured .button:hover {
+		bottom: 140px;
+	}
+
+	section#featured img {
+		width: 540px;
+	}
+	section#featured.small .title {
+		margin: 240px 0 40px 0;
+	}
+
+	section#featured3 img {
+		width: 540px;
+	}
+	section#featured3.small .title {
+		margin: 240px 0 40px 0;
+	}
+
+	section#featured2 img {
+		width: 540px;
+	}
+	section#featured2.small .title {
+		margin: 240px 0 40px 0;
+	}
+
+	section#featured4 img {
+		width: 540px;
+	}
+	section#featured4.small .title {
+		margin: 240px 0 40px 0;
+	}
+
+	section#boats {
+		border-bottom: 5px solid #2964cc;
+		padding: 90px 0;
+	}
+	section#boats .container {
+		width: 960px;
+	}
+	section#boats .title {
+		margin: 0 0 60px 0;
+	}
+	section#boats .title h2 {
+		font: normal 40px/40px "Forza Book";
+		margin: 0 0 15px 0;
+	}
+	section#boats .title p {
+		font: normal 12px/14px "Forza Book";
+	}
+	section#boats ul .box {
+		height: 240px;
+	}
+	section#boats ul .box .description .tag {
+		font: bold 16px/18px "Forza";
+	}
+	section#boats ul .box .description .button {
+		font: bold 14px/16px "Forza";
+	}
+	.boats ul li {
+	    height: 220px;
+	}
+	.boats .description p {
+	    font: bold 13px/20px "Forza";
+	}
+	.boats .description h2 {
+	    font: bold 20px/28px "Forza";
+	}
+
+	.filters {
+		padding: 12px 0;
+	}
+	.filters ul li {
+		font: bold 13px/20px "Forza";
+		padding: 0 51px;
+	}
+	.boats ul li {
+		width: 320px;
+	}
+	.boats img {
+		width: 280px;
+	}
+
+	section#boats .button {
+		margin: 40px 0 0 0;
+	}
+	section#boats .button a {
+		font: bold 14px/54px "Forza";
+		padding: 0 40px;
+	}
+
+	section#benefits {
+		padding: 90px 0 200px 0;
+	}
+	section#benefits h2 {
+		font: bold 40px/40px "Forza";
+		margin: 0 0 60px 0;
+	}
+	section#benefits .container {
+		width: 960px;
+	}
+	section#benefits ul li {
+		margin: 0 0 90px;
+	}
+	section#benefits .content {
+		width: 360px;
+	}
+	section#benefits .content::after {
+		width: 480px;
+		height: 480px;
+	}
+	section#benefits .content::before {
+		width: 240px;
+		left: 92%;
+	}
+	section#benefits ul li .tag {
+		font: bold 16px/20px "Forza";
+		margin: 10px 0;
+	}
+	section#benefits ul li .title {
+		margin: 0;
+	}
+	section#benefits ul li .title h2 {
+		font: bold 30px/30px "Forza";
+	}
+	section#benefits ul li .right .content::before {
+		right: 92%;
+	}
+	section#benefits ul li img {
+		width: 600px;
+		height: auto;
+	}
+
+	section#group {
+		border-bottom: 5px solid #2964cc;
+		padding: 90px 0;
+	}
+	section#group h2 {
+		font: bold 40px/40px "Forza";
+		margin: 0 0 40px 0;
+	}
+	section#group .container {
+	    width: 960px;
+	}
+	section#group ul li {
+		margin: 0 0 90px;
+	}
+	section#group .content {
+		width: 360px;
+	}
+	section#group .content::after {
+		width: 480px;
+		height: 480px;
+	}
+	section#group .content::before {
+		width: 240px;
+		left: 92%;
+	}
+	section#group ul li .tag {
+		font: bold 16px/20px "Forza";
+		margin: 10px 0;
+	}
+	section#group ul li .title {
+		margin: 0;
+	}
+	section#group ul li .title h2 {
+		font: bold 30px/30px "Forza";
+	}
+	section#group ul li .right .content::before {
+		right: 92%;
+	}
+	section#group ul li img {
+		width: 500px;
+		height: auto;
+	}
+
+	section#infos {
+		padding: 90px 0;
+	}
+	section#infos .container {
+		width: 960px;
+	}
+	section#infos h2 {
+		font: bold 40px/40px "Forza";
+		margin: 0 0 40px 0;
+	}
+	section#infos .text {
+		width: 660px;
+	}
+	section#infos .links {
+		margin: 60px 0;
+	}
+	section#infos .links ul li {
+		width: 320px;
+		height: 200px;
+	}
+	section#infos .links ul li .caption span {
+		font: bold 18px/18px "Forza";
+		left: 30px;
+		bottom: 30px;
+	}
+	section#infos .button a {
+		font: bold 14px/54px "Forza";
+		padding: 0 40px;
+	}
+
+	section#infos.boats .text {
+		width: 100%;
+	}
+	section#infos.boats .text p {
+		font-size: 18px;
+		line-height: 30px;
+	}
+	section#video .container {
+		width: 600px;
+	}
+	section#video .tag {
+		font: bold 16px/20px "Forza";
+	}
+	section#video .title h1 {
+		font: bold 40px/40px "Forza";
+	}
+	section#video a.button {
+		width: 60px;
+		height: 60px;
+	}
+
+	section#contacts {
+		border-bottom: 5px solid #2964cc;
+		padding: 90px 0;
+	}
+	section#contacts .container {
+		width: 960px;
+	}
+	section#contacts h1 {
+		font: bold 40px/40px "Forza";
+		margin: 0 0 40px 0;
+	}
+	section#contacts .links {
+		margin: 60px 0;
+	}
+	section#contacts .links ul li {
+		width: 320px;
+		height: 100px;
+	}
+	section#contacts .links ul li span {
+		font: bold 18px/18px "Forza";
+		left: 30px;
+		bottom: 30px;
+	}
+
+	footer {
+		padding: 90px 0 60px 0;
+	}
+	footer .container {
+		width: 960px;
+	}
+	footer .logo {
+		width: 190px;
+	}
+	footer ul.menu_footer {
+		margin: 60px 0 10px 0;
+	}
+	footer ul.menu_footer li {
+		margin: 0 20px;
+	}
+	footer ul.menu_footer li a {
+		font: bold 16px/20px "Forza";
+	}
+	footer ul.submenu_footer li a {
+	    font-size: 16px;
+	}
+	footer ul.social {
+		margin: 30px auto;
+	}
+
+	section#featured.boats .title h1,
+	section#featured.faq .title h1,
+	section#featured.contact .title h1,
+	section#featured.resellers .title h1 {
+		font: bold 40px/40px "Forza";
+	}
+
+	section#contact {
+		padding: 90px 0;
+	}
+	section#contact .title {
+		margin: 0 0 60px 0;
+	}
+	section#contact .title h2 {
+		font: 300 40px/60px "Forza";
+	}
+	section#contact .tab-label {
+		font: bold 14px/50px "Forza";
+		padding: 0 40px;
+	}
+	section#contact .tab-content {
+		top: 94px;
+	}
+	section#contact .form p {
+		font: bold 14px/50px "Forza";
+	}
+	section#contact .form li input {
+		padding: 11px 30px;
+	}
+	section#contact .form li {
+		margin: 0 0 10px 0;
+	}
+	section#contact .form li .button_send {
+		font: bold 14px/54px "Forza";
+		margin: 10px 0 0 0;
+		padding: 0 40px;
+	}
+	section#contact .tabs {
+		height: 600px;
+	}
+
+	section#map {
+		border-bottom: 5px solid #2964cc;
+		padding: 90px 0;
+	}
+	section#map .container {
+		width: 960px;
+	}
+	section#map h2 {
+		font: bold 40px/40px "Forza";
+	}
+	section#map p.subtitle {
+		font: 300 20px/20px "Forza";
+	}
+	section#map .phones span {
+		font: 300 24px/28px "Forza";
+	}
+	section#map p.bold {
+		font: bold 16px/30px "Forza";
+	}
+	section#map .map iframe {
+		width: 960px;
+		height: 480px;
+	}
+
+	section#faq {
+		padding: 90px 0;
+	}
+	section#faq .container {
+		width: 960px;
+	}
+	section#faq .title {
+		margin: 0 0 60px 0;
+	}
+	section#faq .title h2 {
+		font: 300 40px/50px "Forza";
+	}
+	section#faq ul li .question {
+		font: bold 14px/60px "Forza";
+	}
+	section#faq ul li .more {
+		top: 0;
+		right: -10px;
+	}
+	section#faq ul li.active .answer {
+		padding-bottom: 40px;
+	}
+
+	section#infos.boats {
+		padding: 120px 0 60px 0;
+	}
+	section#infos .container {
+		width: 720px;
+	}
+	section#infos.boats h2 {
+		font: normal 40px/40px "Forza Book";
+	}
+	section#infos.boats .button_dotted a {
+		width: 60px;
+		height: 140px;
+	}
+	section#slide {
+		width: 100%;
+		height: 720px;
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		position: relative;
+		clip-path: polygon(50% 11%, 100% 0, 100% 100%, 0 100%, 0 0);
+	}
+	section#slide .slick-arrow::before {
+		width: 110px;
+		height: 110px;
+	}
+
+	section#promo {
+		height: 1440px;
+	}
+	section#promo .featured,
+	section#promo .infos {
+		height: 720px;
+	}
+	section#promo .button {
+		width: 180px;
+		bottom: 120px;
+	}
+	section#promo .button::before {
+		height: 120px;
+		bottom: -120px;
+	}
+	section#promo .button a {
+		font: bold 14px/54px "Forza";
+		padding: 0 40px;
+	}
+	section#promo .button:hover {
+		bottom: 140px;
+	}
+	section#promo .button:hover::before {
+		height: 140px;
+		bottom: -140px;
+	}
+	section#promo .container {
+		width: 960px;
+	}
+	section#promo .infos h2 {
+		font: normal 40px/40px "Forza Book";
+		margin: 0 0 40px 0;
+	}
+	section#promo .infos .button_dotted {
+		margin: 90px auto 0 auto;
+	}
+	section#promo .infos .button_dotted a {
+		width: 60px;
+		height: 150px;
+	}
+
+	section#how {
+		padding: 90px 0;
+	}
+	section#how .tag {
+		font: bold 16px/20px "Forza";
+	}
+
+	section#product {
+		border-bottom: 5px solid #2964cc;
+		padding: 90px 0;
+	}
+	section#product .container {
+		width: 960px;
+	}
+	section#product .image .caption {
+		width: 360px;
+		padding: 90px 40px;
+		right: 40px;
+	}
+	section#product .tag {
+		font: bold 16px/20px "Forza";
+	}
+
+	section#sobre {
+		padding: 180px 0 90px 0;
+	}
+
+	section#equip {
+		border-bottom: 5px solid #2964cc;
+	}
+	section#equip .tag {
+		font: bold 16px/40px "Forza";
+	}
+	section#equip .title h1 {
+		font: 300 34px/34px "Forza";
+	}
+
+	section#reseller {
+		padding: 90px 0 60px 0;
+	}
+	section#reseller .container {
+		width: 900px;
+	}
+	section#reseller .title {
+		margin: 0 0 60px 0;
+	}
+	section#reseller .title h2 {
+		font: 300 40px/50px "Forza";
+	}
+	section#reseller .dealer {
+		width: 290px;
+		border-bottom: 3px solid #2964cc;
+		margin: 5px;
+		padding: 30px 20px;
+	}
+	section#reseller .dealer:nth-child(2),
+	section#reseller .dealer:nth-child(5) {
+		top: -40px;
+	}
+	section#reseller .dealer img {
+		width: 180px;
+	}
+	section#reseller .dealer p {
+		font-size: 13px;
+		line-height: 18px;
+	}
+	section#reseller .dealer a {
+		font: bold 14px/24px "Forza";
+	}
+
+	#aviso .logo {
+		height: 60px;
+	}
+	#aviso .tag {
+		font: bold 18px/20px "Forza";
+	}
+	a.wpp_aviso {
+		width: 60px;
+		height: 60px;
+	}
+
+	#boats .boats .pontoons .item img {
+		width: auto;
+		margin-top: -31px;
+	}
+
+}
+
+/*------------------------------------------------------------------------*/
+/*  480px                                                                 */
+/*------------------------------------------------------------------------*/
+@media only screen and (max-width : 480px) {
+
+	body {
+		font: normal 14px/22px "Maison Neue";
+	}
+
+	h1 { font: bold 40px/40px "Forza" !important; }
+	h2 { font: normal 22px/24px "Forza Book"; }
+	h4 { font: normal 18px/20px "Forza Book"; }
+
+	header ul,
+	section#benefits .content::before,
+	section#group .content::before {
+		display: none;
+	}
+
+	header {
+	    height: 70px;
+	    padding: 0;
+	}
+	header .logo {
+	    top: 10px;
+	}
+
+	a.wpp_button {
+	    width: 50px;
+	    height: 50px;
+	    top: auto;
+	    bottom: 20px;
+	    -webkit-transform: translateY(0);
+	}
+
+	section#featured {
+	    height: 75vh;
+	    background-position: 40% 50%;
+	    position: relative;
+	}
+	
+	section#featured2 {
+	    height: 75vh;
+	    background-position: 40% 50%;
+	    position: relative;
+	}
+
+	section#featured3{
+		height: 30vh !important;
+	}
+
+	section#featured4 {
+	    height: 75vh;
+	    background-position: 40% 50%;
+	    position: relative;
+	}
+
+	section#featured::after {
+	    width: 600px;
+	    height: 600px;
+	    background-image: url(../img/icons/border_dotted_white.svg);
+	}
+
+	section#featured2::after {
+	    width: 600px;
+	    height: 600px;
+	    background-image: url(../img/icons/border_dotted_white.svg);
+	}
+
+	section#featured4::after {
+	    width: 600px;
+	    height: 600px;
+	    background-image: url(../img/icons/border_dotted_white.svg);
+	}
+
+	section#featured .container,
+	section#benefits .container,
+	section#group .container,
+	section#infos .container,
+	section#infos .text,
+	section#video .container,
+	section#sobre .container,
+	section#contacts .container,
+	footer .container {
+	    width: 100%;
+	    padding: 0 30px;
+	}
+
+	section#featured2 .container,
+	section#benefits .container,
+	section#group .container,
+	section#infos .container,
+	section#infos .text,
+	section#video .container,
+	section#sobre .container,
+	section#contacts .container,
+	footer .container {
+	    width: 100%;
+	    padding: 0 30px;
+	}
+
+	section#featured4 .container,
+	section#benefits .container,
+	section#group .container,
+	section#infos .container,
+	section#infos .text,
+	section#video .container,
+	section#sobre .container,
+	section#contacts .container,
+	footer .container {
+	    width: 100%;
+	    padding: 0 30px;
+	}
+
+	section#featured .tag,
+	section#video .tag {
+	    font: bold 14px/18px "Forza";
+	}
+
+	section#featured2 .tag,
+	section#video .tag {
+	    font: bold 14px/18px "Forza";
+	}
+
+	section#featured4 .tag,
+	section#video .tag {
+	    font: bold 14px/18px "Forza";
+	}
+
+
+	section#featured .title::after,
+	section#benefits h2::after,
+	section#group h2::after,
+	section#video .title::after,
+	section#contacts h2::after {
+	    height: 4px;
+	}
+
+	section#featured2 .title::after,
+	section#benefits h2::after,
+	section#group h2::after,
+	section#video .title::after,
+	section#contacts h2::after {
+	    height: 4px;
+	}
+
+	section#featured4 .title::after,
+	section#benefits h2::after,
+	section#group h2::after,
+	section#video .title::after,
+	section#contacts h2::after {
+	    height: 4px;
+	}
+
+	section#featured .button {
+	    width: 140px;
+	    bottom: 60px;
+	}
+
+	.produto-slide section#slide .slick-slide.slick-current{
+		background-size: contain;
+	}
+
+	/* .produto-slide container{
+		padding: 0 !important;
+	} */
+		
+	.produto-slide section#slide .slick-arrow::before {
+		width: 40px;
+		height: 40px;
+	}
+
+	section#featured2 .button {
+	    width: 140px;
+	    bottom: 60px;
+	}
+
+	section#featured4 .button {
+	    width: 140px;
+	    bottom: 60px;
+	}
+
+	section#featured .button::before {
+	    height: 60px;
+	    bottom: -60px;
+	}
+
+	section#featured2 .button::before {
+	    height: 60px;
+	    bottom: -60px;
+	}
+
+	section#featured4 .button::before {
+	    height: 60px;
+	    bottom: -60px;
+	}
+
+	section#boats {
+	    display: inline-block;
+	}
+	section#boats ul {
+	    display: inline-block;
+	}
+	section#boats ul .box {
+	    width: 100%;
+	    height: 240px;
+	    margin: 0 0 5px 0;
+	}
+	section#boats .title {
+	    padding: 0 80px;
+	}
+	section#boats ul .box .description {
+	    padding: 20px 30px;
+	}
+	section#boats ul .box .description .tag {
+	    font: bold 14px/16px "Forza";
+	}
+	section#boats ul .box .description .title {
+	    padding: 0;
+	}
+	section#boats ul .box .description .button {
+	    font: bold 12px/14px "Forza";
+	    background-size: auto 14px;
+	    padding: 0 16px 0 0;
+	}
+	section#boats ul .box .image img {
+	    width: 100%;
+	    height: 240px;
+	    object-fit: cover;
+	}
+
+	#slideshow {
+	    height: 60vh;
+	}
+	#slideshow .pagination {
+	    width: 80px;
+	}
+	#slideshow .pagination .page {
+	    width: 20px;
+	}
+	#slideshow .pagination .page:nth-child(2) {
+	    margin: 0 10px;
+	}
+	section#boats .container {
+	    width: 100%;
+	}
+
+	section#boats .title {
+	    padding: 0 40px;
+	}
+	section#boats .title h2 {
+	    font: normal 34px/34px "Forza Book";
+	}
+	.filters {
+		border: none;
+	    padding: 0;
+	}
+	section#boats ul {
+	    padding: 0 40px;
+	}
+	.filters ul li:hover,
+	.filters ul li.active {
+	    border: 1px solid rgba(15,19,25,1);
+	}
+	.filters ul li {
+	    width: 50%;
+	    font: bold 13px/40px "Forza";
+	    text-align: center;
+	    border: 1px solid rgba(15,19,25,.1);
+	}
+	.boats img {
+	    width: 100%;
+	}
+	section#featured img {
+	    width: 100%;
+		height: 200px;
+	}
+	
+	section#featured2 img {
+		width: 100%;
+	}
+	section#featured2.small .title {
+		margin: 240px 0 40px 0;
+	}
+
+	section#featured4 img {
+		width: 100%;
+	}
+	section#featured4.small .title {
+		margin: 240px 0 40px 0;
+	}
+
+	section#featured3 img {
+		width: 100%;
+	}
+	section#featured3.small .title {
+		margin: 240px 0 40px 0;
+	}
+
+	section#infos.boats {
+	    padding: 60px 0 60px 0;
+	}
+	section#infos.boats .text .left,
+	section#infos.boats .text .right {
+	    width: 100%;
+	    padding: 0;
+	    text-align: center;
+	}
+	section#slide {
+	    height: 480px;
+	    clip-path: none;
+	    overflow: hidden;
+	}
+	section#infos.boats::after {
+	    bottom: -40px;
+	}
+
+	section#benefits::after, section#infos.boats::after, section#featured.boats::after, section#featured.contact::after, section#featured.faq::after {
+	    display: none;
+	}
+
+	section#benefits::after, section#infos.boats::after, section#featured2.boats::after, section#featured2.contact::after, section#featured2.faq::after {
+	    display: none;
+	}
+
+	section#benefits::after, section#infos.boats::after, section#featured4.boats::after, section#featured4.contact::after, section#featured4.faq::after {
+	    display: none;
+	}
+
+	section#slide .slider--item {
+	    height: 480px;
+	}
+	section#slide .slider--item2 {
+	    height: 400px;
+	}
+	section#slide .slick-arrow {
+	    width: 90px;
+	    /* height: 480px; */
+	}
+	section#slide .slick-arrow::before {
+	    width: 60px;
+	    height: 60px;
+	}
+	section#slide .slick-arrow.slick-next::before {
+	    right: 20px;
+	}
+	section#slide .slick-arrow.slick-prev::before {
+	    left: 20px;
+	}
+
+	section#featured .button a,
+	section#boats .button a,
+	section#infos .button a {
+	    font: bold 12px/44px "Forza";
+	    padding: 0 25px;
+	}
+
+	section#featured2 .button a,
+	section#boats .button a,
+	section#infos .button a {
+	    font: bold 12px/44px "Forza";
+	    padding: 0 25px;
+	}
+
+	section#featured4 .button a,
+	section#boats .button a,
+	section#infos .button a {
+	    font: bold 12px/44px "Forza";
+	    padding: 0 25px;
+	}
+
+
+	section#benefits {
+	    padding: 60px 0 160px 0;
+	}
+
+	section#benefits h2,
+	section#group h2,
+	section#infos h2,
+	section#video .title h1,
+	section#contacts h2 {
+	    font: bold 32px/32px "Forza";
+	}
+
+	section#benefits ul li,
+	section#group ul li {
+	    display: flex;
+	    flex-direction: column;
+	    position: relative;
+	    z-index: 1;
+	}
+	section#benefits ul li .left,
+	section#group ul li .left,
+	section#benefits ul li .right,
+	section#group ul li .right,
+	section#infos .links ul li,
+	section#contacts .links ul li,
+	section#benefits ul li img,
+	section#group ul li img {
+	    width: 100%;
+	}
+	section#benefits ul li:nth-child(1),
+	section#group ul li:nth-child(1),
+	section#benefits ul li:nth-child(3),
+	section#group ul li:nth-child(3) {
+	    flex-direction: column-reverse;
+	}
+	section#benefits .content,
+	section#group .content,
+	section#video .container {
+	    width: 100%;
+	    padding: 0 60px;
+	}
+	section#benefits ul li .tag,
+	section#group ul li .tag {
+	    font: bold 14px/18px "Forza";
+	    margin: 15px 0 10px 0;
+	}
+	section#benefits ul li .title,
+	section#group ul li .title {
+	    padding: 0 30px;
+	}
+	section#benefits ul li .title h2,
+	section#group ul li .title h2 {
+	    font: bold 24px/24px "Forza";
+	}
+	section#benefits .content::after,
+	section#group .content::after {
+	    width: 360px;
+	    height: 360px;
+	}
+	section#benefits::before,
+	section#featured.boats::before,
+	section#featured.contact::before,
+	section#featured.faq::before {
+	    -webkit-clip-path: polygon(50% 98%, 100% 0, 100% 100%, 50% 100%, 50% 100%, 0 100%, 0 0);
+	    height: 40px;
+	    bottom: -1px;
+	}
+
+	section#benefits::before,
+	section#featured2.boats::before,
+	section#featured2.contact::before,
+	section#featured2.faq::before {
+	    -webkit-clip-path: polygon(50% 98%, 100% 0, 100% 100%, 50% 100%, 50% 100%, 0 100%, 0 0);
+	    height: 40px;
+	    bottom: -1px;
+	}
+
+	section#benefits::before,
+	section#featured4.boats::before,
+	section#featured4.contact::before,
+	section#featured4.faq::before {
+	    -webkit-clip-path: polygon(50% 98%, 100% 0, 100% 100%, 50% 100%, 50% 100%, 0 100%, 0 0);
+	    height: 40px;
+	    bottom: -1px;
+	}	
+
+	section#benefits::after,
+	section#infos.boats::after,
+	section#featured.boats::after,
+	section#featured.contact::after,
+	section#featured.faq::after {
+	    height: 90px;
+	}
+
+	section#benefits::after,
+	section#infos.boats::after,
+	section#featured2.boats::after,
+	section#featured2.contact::after,
+	section#featured2.faq::after {
+	    height: 90px;
+	}
+
+	section#benefits::after,
+	section#infos.boats::after,
+	section#featured4.boats::after,
+	section#featured4.contact::after,
+	section#featured4.faq::after {
+	    height: 90px;
+	}
+
+	section#boats,
+	section#group,
+	section#infos,
+	section#contacts,
+	footer {
+	    padding: 60px 0;
+	}
+
+	section#video {
+	    height: 75vh;
+		clip-path: polygon(100% 0, 100% 90%, 50% 100%, 0 90%, 0 0);
+	}
+
+	section#contacts .links ul li:nth-child(2) {
+		border-left: 1px solid #E6E6E6;
+		border-right: 1px solid #E6E6E6;
+	    border-top: none;
+	    border-bottom: none;
+	}
+	section#contacts .links {
+	    margin: 0;
+	}
+
+	footer ul.menu_footer {
+		width: 100%;
+	    margin: 40px 0;
+	}
+	footer ul.menu_footer li,
+	footer ul.submenu_footer li {
+	    float: none;
+	    display: block;
+	    margin: 0;
+	}
+	footer ul.menu_footer li a {
+	    font: bold 16px/30px "Forza";
+	}
+	footer ul.submenu_footer {
+	    width: 100%;
+	}
+	footer ul.submenu_footer li a {
+	    line-height: 30px;
+	}
+
+	section#equip .container {
+	    left: 30px;
+	    bottom: 30px;
+	}
+
+	section#faq .container {
+	    width: 100%;
+	    padding: 0 30px;
+	}
+	section#faq .title h2 {
+	    font: 300 32px/40px "Forza";
+	}
+	section#faq ul li {
+	    padding: 30px 15px;
+	}
+	section#faq ul li .more {
+	    top: -35px;
+	    right: -20px;
+	}
+
+	section#contact .container {
+	    width: 100%;
+	    padding: 0 30px;
+	}
+	section#contact .title h2 {
+	    font: 300 32px/40px "Forza";
+	}
+	section#contact .tab-label {
+	    font: bold 12px/40px "Forza";
+	    padding: 0 10px;
+	}
+	section#contact .form li input {
+	    padding: 11px 15px;
+	}
+
+	section#map .container {
+	    width: 100%;
+	    padding: 0 30px;
+	}
+	section#map .map iframe {
+	    width: 100%;
+	}
+
+	section#boats.boats iframe {
+		width: 100%;
+		height: 160px;
+		padding: 0 30px;
+	}
+
+	#aviso .container {
+	    width: 100%;
+	    padding: 0 30px;
+	}
+	#aviso .logo {
+		height: 50px;
+	}
+	#aviso h1 {
+	    letter-spacing: 0;
+    	margin: 20px 0 0 0;
+	}
+	#aviso .tag {
+	    font: bold 12px/16px "Forza";
+	margin: 10px 0 30px 0;
+	}
+	a.wpp_aviso {
+		width: 50px;
+		height: 50px;
+	}
+	.wrapper {
+		position: center;
+		left: -90px;
+	}
+	.wrapper .tooltip {
+		position: center;
+		left: -10px;
+	}
+
+}
+
+/*------------------------------------------------------------------------*/
+/*  400px                                                                 */
+/*------------------------------------------------------------------------*/
+@media only screen and (max-width : 400px) {
+
+	h1 { font: bold 32px/32px "Forza" !important; }
+	h2 { font: normal 22px/24px "Forza Book"; }
+	h4 { font: normal 18px/20px "Forza Book"; }
+
+header .logo {
+    width: 160px;
+}
+
+section#featured::after {
+    width: 540px;
+    height: 540px;
+}
+
+section#featured2::after {
+    width: 540px;
+    height: 540px;
+}
+
+section#featured4::after {
+    width: 540px;
+    height: 540px;
+}
+
+section#featured .container,
+section#benefits .container,
+section#group .container,
+section#infos .container,
+section#infos .text,
+section#video .container,
+section#sobre .container,
+section#contacts .container,
+footer .container {
+    padding: 0 15px;
+}
+
+section#featured2 .container,
+section#benefits .container,
+section#group .container,
+section#infos .container,
+section#infos .text,
+section#video .container,
+section#sobre .container,
+section#contacts .container,
+footer .container {
+    padding: 0 15px;
+}
+
+section#featured4 .container,
+section#benefits .container,
+section#group .container,
+section#infos .container,
+section#infos .text,
+section#video .container,
+section#sobre .container,
+section#contacts .container,
+footer .container {
+    padding: 20px 15px;
+}
+
+
+section#boats ul .box .description {
+    padding: 15px;
+}
+
+section#benefits h2,
+section#group h2,
+section#infos h2,
+section#video .title h1,
+section#contacts h2 {
+    font: bold 24px/24px "Forza";
+}
+
+section#benefits ul li .title,
+section#group ul li .title {
+    padding: 0;
+}
+
+
+
+section#benefits .content,
+section#group .content,
+section#video .container {
+    padding: 0 30px;
+}
+
+.boats ul li {
+    width: 300px;
+}
+
+}
+
+/*------------------------------------------------------------------------*/
+/*  320px                                                                 */
+/*------------------------------------------------------------------------*/
+@media only screen and (max-width : 320px) {
+
+	h1 { font: bold 28px/28px "Forza"; }
+	h2 { font: normal 20px/22px "Forza Book"; }
+	h4 { font: normal 18px/20px "Forza Book"; }
+
+section#featured::after {
+    width: 480px;
+    height: 480px;
+}
+
+section#featured2::after {
+    width: 480px;
+    height: 480px;
+}
+
+section#featured4::after {
+    width: 480px;
+    height: 480px;
+}
+
+section#benefits h2,
+section#group h2,
+section#infos h2,
+section#video .title h1,
+section#contacts h1 {
+    font: bold 20px/20px "Forza";
+}
+
+section#featured .button a,
+section#boats .button a,
+section#infos .button a {
+    font: bold 11px/40px "Forza";
+    padding: 0 20px;
+}
+
+section#featured2 .button a,
+section#boats .button a,
+section#infos .button a {
+    font: bold 11px/40px "Forza";
+    padding: 0 20px;
+}
+
+section#featured4 .button a,
+section#boats .button a,
+section#infos .button a {
+    font: bold 11px/40px "Forza";
+    padding: 0 20px;
+}
+
+section#featured .button {
+    width: 110px;
+    bottom: 40px;
+}
+section#featured .button::before {
+    height: 40px;
+    bottom: -40px;
+}
+
+section#featured2 .button {
+    width: 110px;
+    bottom: 40px;
+}
+section#featured2 .button::before {
+    height: 40px;
+    bottom: -40px;
+}
+
+section#featured4 .button {
+    width: 110px;
+    bottom: 40px;
+}
+section#featured4 .button::before {
+    height: 40px;
+    bottom: -40px;
+}
+
+section#boats .title {
+    padding: 0 40px;
+}
+
+section#benefits ul li .title h2,
+section#group ul li .title h2 {
+    font: bold 20px/20px "Forza";
+}
+
+section#benefits::before,
+section#featured.boats::before,
+section#featured.contact::before,
+section#featured.faq::before {
+    height: 30px;
+}
+section#benefits::after,
+section#featured.boats::after,
+section#featured.contact::after,
+section#featured.faq::after {
+    height: 60px;
+}
+
+section#benefits::before,
+section#featured2.boats::before,
+section#featured2.contact::before,
+section#featured2.faq::before {
+    height: 30px;
+}
+section#benefits::after,
+section#featured2.boats::after,
+section#featured2.contact::after,
+section#featured2.faq::after {
+    height: 60px;
+}
+
+section#benefits::before,
+section#featured4.boats::before,
+section#featured4.contact::before,
+section#featured4.faq::before {
+    height: 30px;
+}
+section#benefits::after,
+section#featured4.boats::after,
+section#featured4.contact::after,
+section#featured4.faq::after {
+    height: 60px;
+}
+
+section#infos .links ul li .caption span,
+section#contacts .links ul li span {
+    font: bold 16px/16px "Forza";
+    padding: 0 20px 0 0;
+    left: 20px;
+    bottom: 20px;
+}
+
+section#equip .container {
+    left: 15px;
+    bottom: 15px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
